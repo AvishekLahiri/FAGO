@@ -1,0 +1,255 @@
+@prefix fago:    <https://w3id.org/fago/ontology#> .
+@prefix fagov:   <https://w3id.org/fago/vocab/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix schema:  <https://schema.org/> .
+@prefix doco:    <http://purl.org/spar/doco/> .
+@prefix fabio:   <http://purl.org/spar/fabio/> .
+@prefix frbr:    <http://purl.org/vocab/frbr/core#> .
+@prefix po:      <http://www.essepuntato.it/2008/12/pattern#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix cc:      <http://creativecommons.org/ns#> .
+@prefix prism:   <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix deo:     <http://purl.org/spar/deo/> .
+
+#################################################################
+#  FAGO core: FAceted fiGure Ontology, field-neutral part
+#
+#  9 classes, 7 object properties and 4 datatype properties of
+#  its own. Everything else is reused: FaBiO/FRBR (papers and their
+#  versions), DoCO and the Pattern Ontology (document parts),
+#  schema.org (caption, image, tools), W3C Web Annotation
+#  (descriptions and notes), PROV-O (who or what made a statement),
+#  IPTC Digital Source Type (AI-generated images), Dublin Core and
+#  the Creative Commons Rights Expression Language (licences and
+#  reuse terms), EU access-right vocabulary (private notes).
+#################################################################
+
+<https://w3id.org/fago/ontology>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/fago/ontology/1.0.0> ;
+    owl:versionInfo "1.0.0" ;
+    dcterms:title "FAceted fiGure Ontology (FAGO): field-neutral core"@en ;
+    dcterms:description "Describes figures in research papers: where they appear, their panels, what they show and what they do in the paper, under which licence they can be reused, how they were made, descriptions and notes added to them, and who or what made each statement."@en ;
+    dcterms:creator "Avishek Lahiri", "Debarshi Kumar Sanyal" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:created "2026-12-09"^^xsd:date ;
+    vann:preferredNamespacePrefix "fago" ;
+    vann:preferredNamespaceUri "https://w3id.org/fago/ontology#" .
+
+# ---------------- reused terms (declared, not imported) ----------------
+doco:FigureBox a owl:Class .   doco:Figure a owl:Class .   doco:Section a owl:Class .
+fabio:Work a owl:Class .       fabio:Expression a owl:Class .
+oa:Annotation a owl:Class .    prov:Entity a owl:Class .   prov:Activity a owl:Class .
+prov:Plan a owl:Class .        prov:Agent a owl:Class .    prov:SoftwareAgent a owl:Class .
+prov:Person a owl:Class .      skos:Concept a owl:Class .  skos:ConceptScheme a owl:Class .
+cc:License a owl:Class .
+prov:Plan rdfs:subClassOf prov:Entity .
+prov:SoftwareAgent rdfs:subClassOf prov:Agent .   prov:Person rdfs:subClassOf prov:Agent .
+
+# FaBiO: a research paper is a Work, realised by one or more versions (Expressions),
+# each of which can contain figures. Subclass axioms repeated from FaBiO.
+fabio:ScholarlyWork a owl:Class ; rdfs:subClassOf fabio:Work .
+fabio:ResearchPaper a owl:Class ; rdfs:subClassOf fabio:ScholarlyWork .
+fabio:Article a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:JournalArticle a owl:Class ; rdfs:subClassOf fabio:Article .
+fabio:ProceedingsPaper a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:ConferencePaper a owl:Class ; rdfs:subClassOf fabio:ProceedingsPaper .
+fabio:WorkshopPaper a owl:Class ; rdfs:subClassOf fabio:ProceedingsPaper .
+fabio:Chapter a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:BookChapter a owl:Class ; rdfs:subClassOf fabio:Chapter .
+fabio:Manuscript a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:Preprint a owl:Class ; rdfs:subClassOf fabio:Manuscript .
+fabio:Book a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:Thesis a owl:Class ; rdfs:subClassOf fabio:Book .
+fabio:ReportDocument a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:SupplementaryInformationFile a owl:Class ; rdfs:subClassOf fabio:Expression .
+fabio:hasArXivId a owl:DatatypeProperty .  prism:doi a owl:DatatypeProperty .
+fabio:hasPublicationYear a owl:AnnotationProperty .   # xsd:gYear
+frbr:partOf a owl:ObjectProperty .
+
+po:contains a owl:ObjectProperty .
+frbr:realization a owl:ObjectProperty .
+prov:wasDerivedFrom a owl:ObjectProperty .
+prov:wasQuotedFrom a owl:ObjectProperty ; rdfs:subPropertyOf prov:wasDerivedFrom .
+prov:alternateOf a owl:ObjectProperty .   # the same figure in another version of the paper
+prov:wasGeneratedBy a owl:ObjectProperty .  prov:used a owl:ObjectProperty .
+prov:wasAssociatedWith a owl:ObjectProperty .  prov:wasInformedBy a owl:ObjectProperty .
+prov:endedAtTime a owl:DatatypeProperty .
+oa:hasTarget a owl:ObjectProperty .  oa:motivatedBy a owl:ObjectProperty .  oa:bodyValue a owl:DatatypeProperty .
+schema:caption a owl:DatatypeProperty .  schema:image a owl:ObjectProperty .  schema:url a owl:ObjectProperty .
+schema:name a owl:DatatypeProperty .  schema:softwareVersion a owl:DatatypeProperty .
+schema:text a owl:DatatypeProperty .  schema:contentUrl a owl:ObjectProperty .
+schema:digitalSourceType a owl:ObjectProperty .
+schema:keywords a owl:DatatypeProperty .  schema:DataDownload a owl:Class .
+schema:license a owl:ObjectProperty .  schema:hasPart a owl:ObjectProperty .  schema:about a owl:ObjectProperty .
+# Alignment with schema.org, so that FAGO data reads as ordinary Web metadata
+dcterms:license owl:equivalentProperty schema:license .
+# SPAR DEO: rhetorical types of sections (used with doco:Section) and targets of the function mapping
+deo:Introduction a owl:Class .  deo:Background a owl:Class .  deo:RelatedWork a owl:Class .  deo:Methods a owl:Class .
+deo:Model a owl:Class .  deo:ProblemStatement a owl:Class .  deo:DatasetDescription a owl:Class .  deo:Results a owl:Class .
+deo:Evaluation a owl:Class .  deo:Discussion a owl:Class .  deo:Conclusion a owl:Class .
+skos:closeMatch a owl:ObjectProperty .
+dcterms:conformsTo a owl:ObjectProperty .
+dcterms:license a owl:ObjectProperty .  dcterms:accessRights a owl:ObjectProperty .
+dcterms:rights a owl:DatatypeProperty .
+dcterms:creator a owl:AnnotationProperty .         # a person IRI on notes; names in ontology headers
+dcterms:rightsHolder a owl:AnnotationProperty .   # an agent IRI or a name
+dcterms:created a owl:AnnotationProperty .        # xsd:date is outside the OWL 2 datatype map
+skos:inScheme a owl:ObjectProperty .  skos:broader a owl:ObjectProperty .
+skos:prefLabel a owl:AnnotationProperty .  skos:definition a owl:AnnotationProperty .
+skos:hasTopConcept a owl:ObjectProperty .
+cc:permits a owl:ObjectProperty .  cc:requires a owl:ObjectProperty .  cc:prohibits a owl:ObjectProperty .
+cc:legalcode a owl:AnnotationProperty .
+vann:preferredNamespacePrefix a owl:AnnotationProperty .  vann:preferredNamespaceUri a owl:AnnotationProperty .
+dcterms:title a owl:AnnotationProperty .  dcterms:description a owl:AnnotationProperty .
+
+#################################################################
+#  Classes (9)
+#################################################################
+
+fago:Figure a owl:Class ; rdfs:subClassOf doco:FigureBox ;
+    rdfs:label "figure"@en ;
+    skos:definition "A numbered figure of a paper version (such as 'Figure 3'), with its number, caption and one image file (schema:image). A panel may have an image file of its own, or be known only by its letter within the figure image. It is contained (po:contains) in one fabio:Expression: a journal article, conference paper, book chapter, preprint, thesis, report or supplementary file."@en .
+
+fago:Panel a owl:Class ; rdfs:subClassOf doco:Figure ;
+    rdfs:label "panel"@en ;
+    skos:definition "One visual unit of a figure (a sub-figure), such as panel (a) of a composite figure. A panel can have its own letter (fago:figureNumber), sub-caption (schema:caption), image file, visual type, function, AI-layer links, chart data, licence, descriptions and notes; what it does not state it inherits from its figure. A figure with a single visual needs no panels."@en .
+
+fago:VisualType a owl:Class ; rdfs:subClassOf skos:Concept ;
+    rdfs:label "visual type"@en ;
+    skos:definition "What a figure or panel looks like: a diagram, a kind of chart, an image, rendered text or code, and so on. Concepts of the Visual type scheme."@en .
+
+fago:Function a owl:Class ; rdfs:subClassOf skos:Concept ;
+    rdfs:label "function"@en ;
+    skos:definition "The role of a figure or panel in the paper (required); which named entities it shows is said by the AI-layer links (optional): task illustration, method overview, data description, results, or other. Results has narrower concepts (main result, ablation study, qualitative results, analysis) for annotators who can tell them apart. Concepts of the Function scheme."@en .
+
+fago:Description a owl:Class ; rdfs:subClassOf oa:Annotation ;
+    rdfs:label "description"@en ;
+    skos:definition "A description of a figure or panel added after publication, written by a person (dcterms:creator) or generated by a model (prov:wasGeneratedBy, naming the model and version, prompt and date), e.g. an AI recaptioning. The printed caption and the authors' alt text are properties of the figure, not descriptions."@en .
+
+fago:PersonalNote a owl:Class ; rdfs:subClassOf oa:Annotation ;
+    rdfs:label "personal note"@en ;
+    skos:definition "A note or tag a user keeps on a figure for their own writing or search. Private unless its dcterms:accessRights says otherwise."@en .
+
+fago:AssertionGraph a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:label "assertion graph"@en ;
+    skos:definition "A named graph of statements produced by one activity. Its provenance (prov:wasGeneratedBy) says which tool, model or person made the statements, when, from which inputs, and whether a person checked them."@en .
+
+fago:ExtractionActivity a owl:Class ; rdfs:subClassOf prov:Activity ;
+    rdfs:label "extraction activity"@en ;
+    skos:definition "A run of a tool, a model or a person that produced or checked statements about figures. A check of another activity's output links to it with prov:wasInformedBy."@en .
+
+fago:Prompt a owl:Class ; rdfs:subClassOf prov:Plan ;
+    rdfs:label "prompt"@en ;
+    skos:definition "The instruction given to a model by an extraction activity (prov:used), kept as text (schema:text) or as a file (schema:contentUrl), with the date it was written."@en .
+
+#################################################################
+#  Object properties (7)
+#################################################################
+
+fago:hasPanel a owl:ObjectProperty ; rdfs:subPropertyOf po:contains , schema:hasPart ;
+    rdfs:label "has panel"@en ; rdfs:domain fago:Figure ; rdfs:range fago:Panel ;
+    skos:definition "Links a figure to one of its panels (sub-figures). The figure acts as a default for its panels: a function, visual type, AI-layer link or licence stated on the figure holds for every panel that does not state its own value for that property (fago-rules.ttl). Upwards, a figure depicts whatever its panels depict (fago-ai.ttl)."@en .
+
+fago:visualType a owl:ObjectProperty ;
+    rdfs:label "visual type"@en ; rdfs:range fago:VisualType ;
+    skos:definition "Links a panel or a figure to one visual type. On a figure with panels, it is the default for panels that have none of their own."@en .
+
+fago:function a owl:ObjectProperty ;
+    rdfs:label "function"@en ; rdfs:range fago:Function ;
+    skos:definition "What a figure or panel does in the paper, e.g. a dataset panel next to a task-definition panel. One or more values. On a figure with panels, it is the default for panels that have none of their own."@en .
+
+fago:mentionedIn a owl:ObjectProperty ;
+    rdfs:label "mentioned in"@en ; rdfs:range doco:Section ;
+    skos:definition "A section of the paper whose text cites the figure or panel. The section is a doco:Section with its heading (dcterms:title, e.g. 'Introduction') and, where known, a SPAR DEO rhetorical type such as deo:Introduction, deo:Methods or deo:Results."@en .
+
+fago:madeWith a owl:ObjectProperty ;
+    rdfs:label "made with"@en ; rdfs:domain fago:Figure ; rdfs:range prov:Agent ;
+    skos:definition "A tool or AI system used to create the figure (a plotting library, a drawing program, or a model such as Claude or Gemini), as declared by the authors. The figure's schema:digitalSourceType (IPTC) says whether the image itself was generated by a model."@en .
+
+fago:similarTo a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:label "similar to"@en ;
+    skos:definition "Two figures or panels that look alike or show the same thing. The assertion graph that holds the link says how it was found and with what confidence."@en .
+
+fago:chartData a owl:ObjectProperty ;
+    rdfs:label "chart data"@en ; rdfs:range schema:DataDownload ;
+    skos:definition "The data behind a chart or plot, extracted into a file stored alongside the image. The file states its format with dcterms:conformsTo; the recommended format is a Vega-Lite specification (https://vega.github.io/schema/vega-lite/v5.json), which records the chart type, axes with titles and units, series and data values, and can be rendered back into a chart. The assertion graph holding the link says which tool or model extracted it."@en .
+
+#################################################################
+#  Datatype properties (4)
+#################################################################
+
+fago:figureNumber a owl:DatatypeProperty ; rdfs:range xsd:string ;
+    rdfs:label "figure number"@en ;
+    skos:definition "The figure number as printed, e.g. 'Figure 3' or 'Fig. S2'; for a panel, its letter as printed, e.g. '(a)'."@en .
+
+fago:altText a owl:DatatypeProperty ; rdfs:domain fago:Figure ; rdfs:range xsd:string ;
+    rdfs:label "alt text"@en ;
+    skos:definition "Alt text supplied by the authors with the paper (as ACM and others allow)."@en .
+
+fago:mentionText a owl:DatatypeProperty ; rdfs:range xsd:string ;
+    rdfs:label "mention text"@en ;
+    skos:definition "Text of the paper that cites the figure or panel: the citing sentence, a few lines, or a larger passage. Repeatable."@en .
+
+fago:confidence a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:label "confidence"@en ;
+    skos:definition "A score in [0,1] given by the tool or model for an assertion graph or a description, when it gives one. Most tools do not."@en .
+
+#################################################################
+#  Concept schemes (field-neutral)
+#################################################################
+
+fagov:VisualTypeScheme a skos:ConceptScheme ; skos:prefLabel "Visual type"@en ;
+    skos:hasTopConcept fagov:Diagram , fagov:Chart , fagov:Image , fagov:TextOrCode , fagov:TableImage , fagov:Illustration , fagov:OtherVisual .
+fagov:FunctionScheme a skos:ConceptScheme ; skos:prefLabel "Function"@en .
+
+fagov:Diagram      a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "diagram"@en ;
+    skos:definition "Boxes, arrows or other symbols showing structure or flow."@en .
+fagov:Flowchart    a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Diagram ; skos:prefLabel "flowchart or pipeline"@en .
+fagov:Chart        a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "chart"@en ;
+    skos:definition "Data plotted against axes or proportions."@en .
+fagov:LineChart    a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Chart ; skos:prefLabel "line chart"@en .
+fagov:BarChart     a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Chart ; skos:prefLabel "bar chart"@en .
+fagov:ScatterPlot  a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Chart ; skos:prefLabel "scatter plot"@en .
+fagov:Heatmap      a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Chart ; skos:prefLabel "heatmap"@en .
+fagov:Image        a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "image"@en ;
+    skos:definition "A photograph, rendering or other raster picture."@en .
+fagov:Screenshot   a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Image ; skos:prefLabel "screenshot"@en .
+fagov:ImageGrid    a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Image ; skos:prefLabel "image grid"@en .
+fagov:TextOrCode   a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "text or code"@en ;
+    skos:definition "Rendered text, code, an algorithm or an example exchange shown as a figure."@en .
+fagov:TableImage   a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "table as image"@en .
+fagov:Illustration a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "illustration"@en ;
+    skos:definition "A drawing or conceptual picture that is not a diagram of structure or flow."@en .
+fagov:OtherVisual  a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:prefLabel "other visual"@en .
+
+fagov:TaskIllustration        a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:prefLabel "task illustration"@en ; skos:closeMatch deo:ProblemStatement ;
+    skos:definition "Explains the problem or task: its definition, inputs and outputs, or an example of it."@en .
+fagov:MethodOverview      a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:prefLabel "method overview"@en ; skos:closeMatch deo:Methods , deo:Model ;
+    skos:definition "Presents a method, model or system: its architecture, pipeline, components or how it works on an example."@en .
+fagov:DataDescription     a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:prefLabel "data description"@en ; skos:closeMatch deo:DatasetDescription ;
+    skos:definition "Describes data: samples, statistics, distributions or how a dataset was built."@en .
+fagov:Results a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:prefLabel "results"@en ; skos:closeMatch deo:Results ;
+    skos:definition "Reports results: scores, comparisons with baselines, ablations, training curves, or outputs used as qualitative results."@en .
+fagov:MainResult          a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:broader fagov:Results ;
+    skos:prefLabel "main result"@en ;
+    skos:definition "The headline results: the method against baselines on the main benchmarks."@en .
+fagov:AblationStudy       a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:broader fagov:Results ;
+    skos:prefLabel "ablation study"@en ;
+    skos:definition "The effect of removing or changing parts of the method."@en .
+fagov:QualitativeResults  a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:broader fagov:Results ;
+    skos:prefLabel "qualitative results"@en ;
+    skos:definition "Example outputs shown as results, e.g. generated images or answers."@en .
+fagov:Analysis            a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:broader fagov:Results ;
+    skos:prefLabel "analysis"@en ; skos:closeMatch deo:Discussion ;
+    skos:definition "Studies of behaviour beyond the main result: error analysis, sensitivity to hyperparameters, scaling or efficiency."@en .
+fagov:OtherFunction       a fago:Function ; skos:inScheme fagov:FunctionScheme ; skos:prefLabel "other"@en ;
+    skos:definition "Anything else, e.g. a motivating illustration."@en .
+

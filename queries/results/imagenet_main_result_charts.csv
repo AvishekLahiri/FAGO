@@ -1,0 +1,22 @@
+figure,number,title,licence,url
+https://w3id.org/aifig/resource/figure/2402.08344-fig1,Figure 1,Implicit Bias in Noisy-SGD: With Applications to Differentially Private Training,CC BY 4.0,https://arxiv.org/pdf/2402.08344#page=1
+https://w3id.org/aifig/resource/figure/2403.18775-fig8,Figure 8,ImageNet-D: Benchmarking Neural Network Robustness on Diffusion Synthetic Object,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2403.18775#page=6
+https://w3id.org/aifig/resource/figure/2405.03228-fig5,Figure 5,TED: Accelerate Model Training by Internal Generalization,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2405.03228#page=6
+https://w3id.org/aifig/resource/figure/2406.05184-fig2,Figure 2,The Unmet Promise of Synthetic Training Images: Using Retrieved Real Images Performs Better,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2406.05184#page=5
+https://w3id.org/aifig/resource/figure/2407.19674-fig3,Figure 3,Advancing Prompt Learning through an External Layer,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2407.19674#page=6
+https://w3id.org/aifig/resource/figure/2408.06927-fig1,Figure 1,Breaking Class Barriers: Efficient Dataset Distillation via Inter-Class Feature Compensator,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2408.06927#page=2
+https://w3id.org/aifig/resource/figure/2410.12183-fig4,Figure 4,TransAgent: Transfer Vision-Language Foundation Models with Heterogeneous Agent Collaboration,CC BY 4.0,https://arxiv.org/pdf/2410.12183#page=8
+https://w3id.org/aifig/resource/figure/2410.14060-fig3,Figure 3,On Partial Prototype Collapse in the DINO Family of Self-Supervised Methods,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2410.14060#page=6
+https://w3id.org/aifig/resource/figure/2410.20250-fig10,Figure 10,Certifiably Robust Model Evaluation in Federated Learning under Meta-Distributional Shifts,CC BY 4.0,https://arxiv.org/pdf/2410.20250#page=35
+https://w3id.org/aifig/resource/figure/2410.20250-fig7,Figure 7,Certifiably Robust Model Evaluation in Federated Learning under Meta-Distributional Shifts,CC BY 4.0,https://arxiv.org/pdf/2410.20250#page=9
+https://w3id.org/aifig/resource/figure/2410.20250-fig9,Figure 9,Certifiably Robust Model Evaluation in Federated Learning under Meta-Distributional Shifts,CC BY 4.0,https://arxiv.org/pdf/2410.20250#page=34
+https://w3id.org/aifig/resource/figure/2502.02257-fig2,Figure 2,UNIP: Rethinking Pre-trained Attention Patterns for Infrared Semantic Segmentation,CC BY 4.0,https://arxiv.org/pdf/2502.02257#page=3
+https://w3id.org/aifig/resource/figure/2503.14867-fig1,Figure 1,DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition,"arXiv perpetual, non-exclusive licence to distribute",https://arxiv.org/pdf/2503.14867#page=1
+https://w3id.org/aifig/resource/figure/2504.02412-fig10,Figure 10,Bridging the Theoretical Gap in Randomized Smoothing,CC BY 4.0,https://arxiv.org/pdf/2504.02412#page=17
+https://w3id.org/aifig/resource/figure/2504.02412-fig3,Figure 3,Bridging the Theoretical Gap in Randomized Smoothing,CC BY 4.0,https://arxiv.org/pdf/2504.02412#page=8
+https://w3id.org/aifig/resource/figure/2504.02412-fig9,Figure 9,Bridging the Theoretical Gap in Randomized Smoothing,CC BY 4.0,https://arxiv.org/pdf/2504.02412#page=16
+https://w3id.org/aifig/resource/figure/2511.03148-fig4,Figure 4,Test Time Adaptation Using Adaptive Quantile Recalibration,CC BY 4.0,https://arxiv.org/pdf/2511.03148#page=7
+https://w3id.org/aifig/resource/figure/2511.03148-fig6,Figure 6,Test Time Adaptation Using Adaptive Quantile Recalibration,CC BY 4.0,https://arxiv.org/pdf/2511.03148#page=11
+https://w3id.org/aifig/resource/figure/2511.08368-fig3,Figure 3,A Circular Argument : Does RoPE need to be Equivariant for Vision?,CC BY 4.0,https://arxiv.org/pdf/2511.08368#page=9
+https://w3id.org/aifig/resource/figure/2601.10836-fig1,Figure 1,"One Model, Many Behaviors: Training-Induced Effects on Out-of-Distribution Detection",CC BY 4.0,https://arxiv.org/pdf/2601.10836#page=1
+https://w3id.org/aifig/resource/figure/2602.18858-fig2,Figure 2,Hyperbolic Busemann Neural Networks,CC BY-NC-SA 4.0,https://arxiv.org/pdf/2602.18858#page=6

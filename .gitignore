@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/work/
+/data/
+/examples/schemaorg-figures.jsonld
+*.safetensors

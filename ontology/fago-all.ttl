@@ -1,0 +1,19 @@
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+# Entry point of FAGO: the field-neutral core, the AI layer and the reuse terms of
+# common licences, published and loaded together. Other fields can import the core
+# alone and add their own layer as the AI layer does.
+
+<https://w3id.org/fago>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/fago/1.0.0> ;
+    owl:versionInfo "1.0.0" ;
+    dcterms:title "FAceted fiGure Ontology (FAGO)"@en ;
+    dcterms:description "Describes figures in AI research papers. Loads the field-neutral core (https://w3id.org/fago/ontology; prefixes fago:, fagov:), the AI layer (https://w3id.org/fago/ai; prefix fagoai:) and the reuse terms of common licences (https://w3id.org/fago/licences)."@en ;
+    dcterms:creator "Avishek Lahiri", "Debarshi Kumar Sanyal" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:created "2026-12-09"^^xsd:date ;
+    owl:imports <https://w3id.org/fago/ontology> , <https://w3id.org/fago/ai> , <https://w3id.org/fago/licences> .

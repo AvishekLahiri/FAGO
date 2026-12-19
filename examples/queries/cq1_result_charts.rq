@@ -1,0 +1,29 @@
+# CQ1: Which charts report results on a given dataset with a given metric, which methods do they show, and is their data available?
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+
+SELECT ?figure ?panel ?type ?method ?data WHERE {
+  ?figure a fago:Figure ; fago:hasPanel? ?panel .          # a panel, or a figure without panels
+  ?panel fagoai:showsDataset lpwcd:conll-2003 ;
+         fagoai:showsMetric ?metric ;
+         fagoai:showsMethod ?method ;
+         fago:visualType ?type ;
+         fago:function/skos:broader* fagov:Results .   # results, or main result, ablation, ...
+  ?metric schema:name "F1 score" .
+  ?type skos:broader* fagov:Chart .
+  OPTIONAL { ?panel fago:chartData ?d . ?d schema:contentUrl ?data }
+}
+ORDER BY ?figure ?panel ?method

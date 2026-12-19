@@ -1,0 +1,32 @@
+# CQ2: For each figure, under which licence can it be reused, where does that licence come from, and may I share it, modify it, or use it commercially without asking?
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+
+# Run on the graph with inherited values (fago-rules.ttl): a figure's licence is its own, or else
+# the one it inherited from its paper version (stored in the graph of inherited values).
+SELECT ?figure ?licence ?licenceFrom ?share ?modify ?commercial ?attribution WHERE {
+  ?version po:contains ?figure . ?figure a fago:Figure .
+  OPTIONAL { ?figure dcterms:license ?fl }
+  BIND (COALESCE(?fl, fagov:NoPublicLicence) AS ?lic)
+  BIND (IF(!BOUND(?fl), "none recorded",
+        IF(EXISTS { GRAPH g:inherited { ?figure dcterms:license ?fl } }, "paper version", "figure")) AS ?licenceFrom)
+  ?lic rdfs:label ?licence .
+  BIND (EXISTS { ?lic cc:permits cc:Distribution } AS ?share)
+  BIND (EXISTS { ?lic cc:permits cc:DerivativeWorks } AS ?modify)
+  BIND (?share && NOT EXISTS { ?lic cc:prohibits cc:CommercialUse } AS ?commercial)
+  BIND (EXISTS { ?lic cc:requires cc:Attribution } AS ?attribution)
+}
+ORDER BY ?figure

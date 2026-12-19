@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use FAGO or AIFig-KG, please cite the paper below.
+title: "FAGO and AIFig-KG"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: https://github.com/AvishekLahiri/FAGO
+authors:
+  - family-names: Lahiri
+    given-names: Avishek
+  - family-names: Sanyal
+    given-names: Debarshi Kumar
+preferred-citation:
+  type: conference-paper
+  title: "FAGO: An Ontology for Figures in Scholarly Papers"
+  year: 2027
+  collection-title: Proceedings of the ACM Web Conference 2027 (WWW '27)
+  authors:
+    - family-names: Lahiri
+      given-names: Avishek
+    - family-names: Sanyal
+      given-names: Debarshi Kumar

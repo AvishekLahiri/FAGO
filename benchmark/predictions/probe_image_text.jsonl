@@ -1,0 +1,200 @@
+{"fig_id": "2401.05518-fig1", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.05518-fig4", "vt": "Chart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.05518-fig5", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.05518-fig6", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.11709-fig3", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.11709-fig4", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.11709-fig5", "vt": "Image", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2401.11709-fig6", "vt": "ImageGrid", "fn": ["TaskIllustration", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2402.17930-fig3", "vt": "ImageGrid", "fn": ["TaskIllustration", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2402.17930-figC2", "vt": "Chart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.03122-fig12", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.03122-fig8", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.03122-fig9", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.06324-fig1", "vt": "Chart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.14183-fig2", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.14183-fig3", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.14183-fig5", "vt": "ImageGrid", "fn": ["AblationStudy", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2403.14183-figS3", "vt": "ImageGrid", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2404.05595-fig1", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2404.05595-fig17", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2404.05595-fig4", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2404.05595-fig8", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2405.17694-fig1", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2406.11839-fig1", "vt": "BarChart", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2406.11839-fig2", "vt": "Flowchart", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2406.11839-fig3", "vt": "ImageGrid", "fn": ["TaskIllustration", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2406.11839-fig4", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.08822-fig1", "vt": "Illustration", "fn": ["TaskIllustration", "DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.08822-fig3", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.08822-fig5", "vt": "BarChart", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.10459-fig3", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.10459-fig4", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.10459-fig5", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.10459-fig6", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.16289-fig1", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.16289-fig2", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.16289-fig3", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2407.16289-figB_1", "vt": "LineChart", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2408.06152-fig4", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2408.06152-fig7", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2408.06152-fig9", "vt": "BarChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2409.05379-fig2", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2409.05379-fig3", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2409.05379-fig4", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2409.05379-fig5", "vt": "EmbeddingPlot", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2409.05471-fig1", "vt": "BarChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2409.05471-fig2", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.02729-fig1", "vt": "Flowchart", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.02729-fig5", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.02729-fig6", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.10986-fig1", "vt": "Chart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.10986-fig2", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.10986-fig5", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.10986-fig8", "vt": "ScatterPlot", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.13727-fig6", "vt": "Screenshot", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.13727-fig7", "vt": "Screenshot", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2410.13727-fig9", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2411.01045-fig1", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2411.01045-fig2", "vt": "Illustration", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.05256-fig1", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.05256-fig2", "vt": "ImageGrid", "fn": ["DataDescription", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.05256-fig5", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.07030-fig3", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.07030-fig4", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.07030-fig5", "vt": "BarChart", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.07030-fig6", "vt": "Screenshot", "fn": ["DataDescription", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.09501-fig14", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.09501-fig4", "vt": "Flowchart", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.09501-fig5", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.09501-fig7", "vt": "TextOrCode", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.17134-fig1", "vt": "Diagram", "fn": ["OtherFunction"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2412.17134-fig2", "vt": "Diagram", "fn": ["OtherFunction"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2501.02786-fig10", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2501.02786-fig4", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2501.02786-fig6", "vt": "BarChart", "fn": ["AblationStudy", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2502.09850-fig3", "vt": "BarChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2502.09850-fig4", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2502.09850-fig5", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2502.20330-fig1", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2502.20330-fig2", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2502.20330-fig3", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.00910-fig1", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.00910-fig5", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.00910-fig8", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.20593-fig5", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.20593-fig6", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.20593-fig8", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2504.20593-fig9", "vt": "Diagram", "fn": ["OtherFunction"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.00704-fig10", "vt": "ImageGrid", "fn": ["TaskIllustration", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.00704-fig4", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.00704-figS6", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.10057-fig1", "vt": "Flowchart", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.10057-fig2", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.10057-fig3", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.10057-fig5", "vt": "LineChart", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.15039-fig1", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.18601-fig12", "vt": "BarChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.18601-fig2", "vt": "Chart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.18601-fig3", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2505.18601-fig5", "vt": "ScatterPlot", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2506.14648-fig2", "vt": "Illustration", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2506.14648-fig3", "vt": "TrainingCurve", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2506.14648-fig8", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2506.21535-fig1", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2506.21535-fig2", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2506.21535-fig3", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2508.08976-fig1", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2508.08976-fig2", "vt": "LineChart", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2508.08976-fig4", "vt": "ScatterPlot", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.21317-fig1", "vt": "Flowchart", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.21317-fig3", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.21317-fig5", "vt": "BarChart", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.21317-fig7", "vt": "BarChart", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.23991-fig1", "vt": "ImageGrid", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.23991-fig2", "vt": "Diagram", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.23991-fig3", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.23991-fig5", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.24368-fig12", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.24368-fig17", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2509.24368-fig20", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2510.18516-figS1", "vt": "Chart", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2510.18516-figS4", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2510.18516-figS6", "vt": "ImageGrid", "fn": ["AblationStudy", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.16685-fig2", "vt": "Diagram", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.16685-fig4", "vt": "Diagram", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.16685-fig5", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.16685-fig6", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.17133-fig6", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.17133-figS11", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.17133-figS2", "vt": "ImageGrid", "fn": ["TaskIllustration", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.17133-figS9", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.18858-fig1", "vt": "Diagram", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.18858-fig2", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.18858-fig3", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.22425-fig2", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.22425-fig4", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2511.22425-fig7", "vt": "GeneratedSamples", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.04733-fig3", "vt": "Chart", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.04733-fig4", "vt": "BarChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.04733-fig7", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.14574-fig2", "vt": "ImageGrid", "fn": ["TaskIllustration", "DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.14574-fig4", "vt": "ImageGrid", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.14574-fig6", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2512.14574-fig7", "vt": "LineChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.09531-fig2", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.09531-fig3", "vt": "Illustration", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.09531-fig4", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.11429-fig1", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.11429-fig4", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.11429-fig5", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.11429-fig8", "vt": "BarChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.12805-fig1", "vt": "Flowchart", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.12805-fig3", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.12805-fig4", "vt": "BarChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2601.12805-fig7", "vt": "Chart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2602.13812-fig1", "vt": "PromptResponseExample", "fn": ["TaskIllustration", "DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2602.13812-fig3", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2602.13812-fig5", "vt": "Chart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2603.14625-fig1", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2603.14625-fig2", "vt": "TrainingCurve", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.17769-fig1", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.17769-fig3", "vt": "BarChart", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.17769-fig4", "vt": "BarChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.20447-fig1", "vt": "LineChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.20447-fig2", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.23307-fig21", "vt": "Chart", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.23307-fig3", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.23307-fig9", "vt": "LineChart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.27258-fig1", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.27258-fig3", "vt": "Diagram", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.27258-fig5", "vt": "Diagram", "fn": ["OtherFunction"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2604.27258-fig6", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2605.24465-fig1", "vt": "Image", "fn": ["TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2605.24465-fig5", "vt": "Chart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2605.24465-fig6", "vt": "Illustration", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2605.28520-fig2", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2605.28520-fig3", "vt": "BarChart", "fn": ["AblationStudy"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2605.28520-fig4", "vt": "Chart", "fn": ["Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.01367-fig1", "vt": "ImageGrid", "fn": ["MethodOverview", "TaskIllustration"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.01367-fig2", "vt": "Flowchart", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.01367-fig3", "vt": "Diagram", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.01367-fig5", "vt": "ImageGrid", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.07300-fig1", "vt": "TextOrCode", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.07300-fig29", "vt": "TextOrCode", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.07300-fig3", "vt": "BarChart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.07300-fig32", "vt": "TextOrCode", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.13971-fig11", "vt": "GeneratedSamples", "fn": ["QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.13971-fig4", "vt": "GeneratedSamples", "fn": ["QualitativeResults", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2606.13971-fig8", "vt": "LineChart", "fn": ["AblationStudy", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.00171-fig1", "vt": "Flowchart", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.00171-fig4", "vt": "Chart", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.00171-fig8", "vt": "Heatmap", "fn": ["MainResult"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.00171-fig9", "vt": "ScatterPlot", "fn": ["MainResult", "Analysis"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.26345-fig10", "vt": "NeuralArchitecture", "fn": ["MethodOverview"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.26345-fig4", "vt": "ImageGrid", "fn": ["TaskIllustration", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.26345-fig6", "vt": "ImageGrid", "fn": ["TaskIllustration", "DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2607.26345-fig7", "vt": "ImageGrid", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2609.18739-fig2", "vt": "TextOrCode", "fn": ["TaskIllustration", "DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2609.18739-fig4", "vt": "ImageGrid", "fn": ["DataDescription", "QualitativeResults"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}
+{"fig_id": "2609.18739-fig5", "vt": "TextOrCode", "fn": ["DataDescription"], "tasks": [], "methods": [], "datasets": [], "metrics": [], "panels": [], "kw": []}

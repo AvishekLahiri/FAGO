@@ -1,0 +1,26 @@
+# CQ8: Which figures are similar to a given figure, in which paper version, under what licence, and who found the link with what confidence?
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+
+SELECT DISTINCT ?similar ?version ?licence ?confidence ?finder WHERE {
+  { GRAPH ?g { aifig:fig1 fago:similarTo ?similar } } UNION { GRAPH ?g { ?similar fago:similarTo aifig:fig1 } }
+  ?g prov:wasGeneratedBy ?act .
+  ?act prov:wasAssociatedWith ?agent . ?agent schema:name ?finder .
+  OPTIONAL { ?g fago:confidence ?confidence }
+  ?version po:contains ?similar .
+  OPTIONAL { ?version dcterms:license ?l . ?l rdfs:label ?licence }
+}
+ORDER BY ?similar

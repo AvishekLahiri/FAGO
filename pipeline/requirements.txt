@@ -1,0 +1,14 @@
+# Corpus collection, figure extraction and annotation. Versions are those used for the paper where pinned.
+requests>=2.32
+pymupdf>=1.24
+pylatexenc==2.11
+pillow>=11.0
+openai>=1.100
+numpy>=2.0
+scikit-learn==1.6.1
+# GPU steps: serving, LoRA training and encoder features
+vllm==0.26.0
+transformers==5.14.1
+peft==0.22.0
+torch>=2.11
+sentence-transformers

@@ -1,0 +1,36 @@
+# Export: every figure as a schema.org ImageObject (contentUrl, caption, licence, credit, the paper it is part of,
+# the entities it is about, keywords). These are the fields that Web search engines read for images, e.g. the
+# licence fields behind Google Images' "Licensable" badge. Run on the graph with inherited and inferred values.
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+PREFIX frbr:    <http://purl.org/vocab/frbr/core#>
+
+CONSTRUCT {
+  ?figure a schema:ImageObject ; schema:contentUrl ?img ; schema:name ?num ; schema:caption ?cap ;
+          schema:license ?lic ; schema:creditText ?credit ; schema:isPartOf ?work ;
+          schema:about ?entity ; schema:keywords ?kw .
+  ?work a schema:ScholarlyArticle ; schema:name ?title .
+} WHERE {
+  ?version po:contains ?figure . ?figure a fago:Figure ; schema:image ?img .
+  ?work frbr:realization ?version . OPTIONAL { ?work dcterms:title ?title }
+  OPTIONAL { ?figure fago:figureNumber ?num }
+  OPTIONAL { ?figure schema:caption ?cap }
+  OPTIONAL { ?figure dcterms:license ?lic }                  # stated or inherited from the paper version
+  OPTIONAL { ?figure dcterms:rights ?r }
+  BIND (COALESCE(?r, CONCAT(COALESCE(?num, "Figure"), ", from: ", STR(?title))) AS ?credit)
+  OPTIONAL { ?figure fagoai:depicts ?entity }                # includes what its panels show
+  OPTIONAL { ?figure schema:keywords ?kw }
+}

@@ -1,0 +1,345 @@
+venue,function,figures,percent
+AAAI,analysis,478,28.3
+AAAI,method overview,439,26
+AAAI,qualitative results,283,16.7
+AAAI,main result,193,11.4
+AAAI,task illustration,160,9.5
+AAAI,data description,159,9.4
+AAAI,ablation study,101,6
+AAAI,other,19,1.1
+AAMAS,analysis,171,31.1
+AAMAS,main result,146,26.5
+AAMAS,method overview,79,14.4
+AAMAS,data description,48,8.7
+AAMAS,other,39,7.1
+AAMAS,task illustration,38,6.9
+AAMAS,qualitative results,30,5.5
+AAMAS,ablation study,20,3.6
+ACL,analysis,845,34.3
+ACL,method overview,489,19.8
+ACL,data description,398,16.2
+ACL,main result,262,10.6
+ACL,qualitative results,212,8.6
+ACL,task illustration,174,7.1
+ACL,ablation study,162,6.6
+ACL,other,54,2.2
+ACMMM,method overview,260,28.2
+ACMMM,qualitative results,254,27.5
+ACMMM,analysis,173,18.7
+ACMMM,task illustration,104,11.3
+ACMMM,data description,90,9.8
+ACMMM,ablation study,76,8.2
+ACMMM,main result,56,6.1
+ACMMM,other,3,0.3
+AISTATS,analysis,288,41.4
+AISTATS,main result,191,27.4
+AISTATS,qualitative results,65,9.3
+AISTATS,data description,51,7.3
+AISTATS,method overview,45,6.5
+AISTATS,task illustration,31,4.5
+AISTATS,other,27,3.9
+AISTATS,ablation study,13,1.9
+BMVC,qualitative results,129,32.3
+BMVC,method overview,97,24.3
+BMVC,analysis,81,20.3
+BMVC,ablation study,42,10.5
+BMVC,task illustration,31,7.8
+BMVC,data description,27,6.8
+BMVC,main result,23,5.8
+CADE,method overview,34,45.9
+CADE,other,18,24.3
+CADE,analysis,10,13.5
+CADE,main result,5,6.8
+CADE,qualitative results,3,4.1
+CADE,task illustration,3,4.1
+CADE,ablation study,2,2.7
+CIKM,analysis,129,32.3
+CIKM,method overview,128,32
+CIKM,task illustration,49,12.3
+CIKM,data description,41,10.3
+CIKM,main result,35,8.8
+CIKM,qualitative results,29,7.3
+CIKM,ablation study,17,4.3
+CIKM,other,4,1
+COLT,analysis,49,39.5
+COLT,main result,25,20.2
+COLT,method overview,24,19.4
+COLT,other,19,15.3
+COLT,task illustration,10,8.1
+COLT,data description,1,0.8
+CP,main result,26,37.1
+CP,analysis,24,34.3
+CP,method overview,18,25.7
+CP,ablation study,2,2.9
+CP,task illustration,2,2.9
+CP,qualitative results,1,1.4
+CVPR,qualitative results,1082,38.1
+CVPR,method overview,630,22.2
+CVPR,analysis,528,18.6
+CVPR,task illustration,234,8.2
+CVPR,ablation study,232,8.2
+CVPR,data description,211,7.4
+CVPR,main result,159,5.6
+CVPR,other,25,0.9
+EACL,analysis,334,45.3
+EACL,method overview,135,18.3
+EACL,data description,114,15.4
+EACL,main result,95,12.9
+EACL,task illustration,51,6.9
+EACL,qualitative results,26,3.5
+EACL,ablation study,12,1.6
+EACL,other,9,1.2
+EC,analysis,125,44.3
+EC,method overview,36,12.8
+EC,other,35,12.4
+EC,main result,34,12.1
+EC,data description,30,10.6
+EC,task illustration,19,6.7
+EC,qualitative results,6,2.1
+EC,ablation study,2,0.7
+ECAI,analysis,205,35.2
+ECAI,method overview,113,19.4
+ECAI,main result,82,14.1
+ECAI,qualitative results,58,10
+ECAI,data description,53,9.1
+ECAI,task illustration,43,7.4
+ECAI,ablation study,34,5.8
+ECAI,other,13,2.2
+ECCV,qualitative results,780,37.1
+ECCV,method overview,461,21.9
+ECCV,analysis,380,18.1
+ECCV,data description,224,10.7
+ECCV,task illustration,171,8.1
+ECCV,ablation study,157,7.5
+ECCV,main result,101,4.8
+ECCV,other,14,0.7
+ECMLPKDD,analysis,178,42
+ECMLPKDD,method overview,76,17.9
+ECMLPKDD,main result,70,16.5
+ECMLPKDD,qualitative results,44,10.4
+ECMLPKDD,data description,36,8.5
+ECMLPKDD,task illustration,24,5.7
+ECMLPKDD,ablation study,13,3.1
+ECMLPKDD,other,4,0.9
+EMNLP,analysis,847,38.3
+EMNLP,method overview,436,19.7
+EMNLP,data description,283,12.8
+EMNLP,main result,243,11
+EMNLP,qualitative results,232,10.5
+EMNLP,task illustration,152,6.9
+EMNLP,ablation study,73,3.3
+EMNLP,other,70,3.2
+FOGA,analysis,38,47.5
+FOGA,main result,17,21.3
+FOGA,data description,13,16.3
+FOGA,method overview,4,5
+FOGA,task illustration,3,3.8
+FOGA,qualitative results,2,2.5
+FOGA,other,2,2.5
+FOGA,ablation study,1,1.3
+GECCO,analysis,114,38.1
+GECCO,main result,84,28.1
+GECCO,method overview,53,17.7
+GECCO,task illustration,16,5.4
+GECCO,data description,13,4.3
+GECCO,ablation study,11,3.7
+GECCO,qualitative results,10,3.3
+GECCO,other,5,1.7
+HRI,method overview,66,29.2
+HRI,main result,48,21.2
+HRI,data description,46,20.4
+HRI,qualitative results,35,15.5
+HRI,task illustration,26,11.5
+HRI,analysis,23,10.2
+HRI,other,1,0.4
+ICAPS,analysis,32,25.4
+ICAPS,main result,29,23
+ICAPS,method overview,21,16.7
+ICAPS,task illustration,16,12.7
+ICAPS,data description,12,9.5
+ICAPS,other,10,7.9
+ICAPS,ablation study,6,4.8
+ICAPS,qualitative results,1,0.8
+ICCV,qualitative results,688,38.1
+ICCV,method overview,373,20.6
+ICCV,analysis,270,14.9
+ICCV,data description,247,13.7
+ICCV,task illustration,144,8
+ICCV,ablation study,124,6.9
+ICCV,main result,93,5.1
+ICCV,other,16,0.9
+ICDM,analysis,80,39.6
+ICDM,method overview,44,21.8
+ICDM,main result,34,16.8
+ICDM,task illustration,18,8.9
+ICDM,ablation study,14,6.9
+ICDM,qualitative results,9,4.5
+ICDM,data description,7,3.5
+ICDM,other,4,2
+ICLR,analysis,1246,35.9
+ICLR,qualitative results,599,17.3
+ICLR,method overview,514,14.8
+ICLR,main result,512,14.8
+ICLR,data description,395,11.4
+ICLR,ablation study,206,5.9
+ICLR,task illustration,179,5.2
+ICLR,other,43,1.2
+ICME,method overview,155,36.3
+ICME,qualitative results,108,25.3
+ICME,analysis,79,18.5
+ICME,task illustration,48,11.2
+ICME,main result,30,7
+ICME,ablation study,29,6.8
+ICME,data description,20,4.7
+ICME,other,2,0.5
+ICML,analysis,889,38.2
+ICML,main result,416,17.9
+ICML,qualitative results,398,17.1
+ICML,method overview,302,13
+ICML,ablation study,147,6.3
+ICML,task illustration,127,5.5
+ICML,data description,126,5.4
+ICML,other,26,1.1
+ICRA,method overview,366,31.1
+ICRA,qualitative results,323,27.5
+ICRA,task illustration,159,13.5
+ICRA,main result,151,12.9
+ICRA,analysis,146,12.4
+ICRA,data description,117,10
+ICRA,ablation study,32,2.7
+ICRA,other,6,0.5
+IJCAI,method overview,181,27.5
+IJCAI,analysis,156,23.7
+IJCAI,qualitative results,92,14
+IJCAI,main result,89,13.5
+IJCAI,task illustration,72,11
+IJCAI,data description,42,6.4
+IJCAI,ablation study,34,5.2
+IJCAI,other,29,4.4
+IJCAR,method overview,37,42
+IJCAR,other,19,21.6
+IJCAR,main result,15,17
+IJCAR,analysis,12,13.6
+IJCAR,ablation study,4,4.5
+IJCAR,task illustration,2,2.3
+IJCAR,qualitative results,1,1.1
+IROS,method overview,409,34.7
+IROS,qualitative results,315,26.7
+IROS,analysis,143,12.1
+IROS,task illustration,128,10.9
+IROS,main result,121,10.3
+IROS,data description,120,10.2
+IROS,ablation study,35,3
+IROS,other,8,0.7
+Interspeech,method overview,160,45.1
+Interspeech,analysis,98,27.6
+Interspeech,main result,48,13.5
+Interspeech,data description,24,6.8
+Interspeech,task illustration,23,6.5
+Interspeech,qualitative results,16,4.5
+Interspeech,ablation study,7,2
+KDD,analysis,410,36.3
+KDD,method overview,232,20.5
+KDD,main result,169,14.9
+KDD,qualitative results,107,9.5
+KDD,data description,106,9.4
+KDD,task illustration,99,8.8
+KDD,ablation study,59,5.2
+KDD,other,11,1
+KR,other,41,31.8
+KR,method overview,34,26.4
+KR,analysis,25,19.4
+KR,main result,16,12.4
+KR,task illustration,12,9.3
+KR,qualitative results,1,0.8
+KR,data description,1,0.8
+MICCAI,method overview,161,38.2
+MICCAI,qualitative results,131,31.1
+MICCAI,analysis,59,14
+MICCAI,main result,43,10.2
+MICCAI,task illustration,35,8.3
+MICCAI,data description,23,5.5
+MICCAI,ablation study,21,5
+MMSys,method overview,46,29.5
+MMSys,analysis,35,22.4
+MMSys,main result,24,15.4
+MMSys,qualitative results,21,13.5
+MMSys,data description,18,11.5
+MMSys,task illustration,14,9
+MMSys,other,4,2.6
+MMSys,ablation study,4,2.6
+NAACL,analysis,305,37.3
+NAACL,data description,174,21.3
+NAACL,method overview,161,19.7
+NAACL,main result,83,10.1
+NAACL,task illustration,53,6.5
+NAACL,qualitative results,45,5.5
+NAACL,other,15,1.8
+NAACL,ablation study,14,1.7
+NeurIPS,analysis,1060,35.7
+NeurIPS,qualitative results,600,20.2
+NeurIPS,main result,456,15.4
+NeurIPS,method overview,438,14.8
+NeurIPS,data description,248,8.4
+NeurIPS,ablation study,164,5.5
+NeurIPS,task illustration,158,5.3
+NeurIPS,other,41,1.4
+PPSN,analysis,58,39.5
+PPSN,main result,46,31.3
+PPSN,method overview,20,13.6
+PPSN,qualitative results,14,9.5
+PPSN,task illustration,8,5.4
+PPSN,data description,5,3.4
+PPSN,other,1,0.7
+SAT,main result,27,49.1
+SAT,method overview,14,25.5
+SAT,other,6,10.9
+SAT,analysis,6,10.9
+SAT,task illustration,2,3.6
+SIGGRAPH,qualitative results,347,47.5
+SIGGRAPH,method overview,158,21.6
+SIGGRAPH,ablation study,91,12.5
+SIGGRAPH,analysis,86,11.8
+SIGGRAPH,task illustration,65,8.9
+SIGGRAPH,main result,26,3.6
+SIGGRAPH,data description,23,3.2
+SIGGRAPH,other,3,0.4
+SIGGRAPHAsia,qualitative results,334,49.7
+SIGGRAPHAsia,method overview,161,24
+SIGGRAPHAsia,ablation study,66,9.8
+SIGGRAPHAsia,task illustration,58,8.6
+SIGGRAPHAsia,analysis,50,7.4
+SIGGRAPHAsia,main result,38,5.7
+SIGGRAPHAsia,data description,24,3.6
+SIGGRAPHAsia,other,3,0.4
+SIGSPATIAL,method overview,56,28
+SIGSPATIAL,analysis,41,20.5
+SIGSPATIAL,qualitative results,36,18
+SIGSPATIAL,data description,31,15.5
+SIGSPATIAL,task illustration,20,10
+SIGSPATIAL,main result,19,9.5
+SIGSPATIAL,ablation study,7,3.5
+UAI,analysis,155,39.4
+UAI,main result,93,23.7
+UAI,method overview,43,10.9
+UAI,qualitative results,40,10.2
+UAI,data description,30,7.6
+UAI,task illustration,21,5.3
+UAI,other,16,4.1
+UAI,ablation study,5,1.3
+WACV,qualitative results,326,30.8
+WACV,method overview,250,23.6
+WACV,analysis,236,22.3
+WACV,data description,90,8.5
+WACV,task illustration,81,7.6
+WACV,ablation study,74,7
+WACV,main result,74,7
+WACV,other,2,0.2
+WSDM,analysis,102,40.8
+WSDM,method overview,73,29.2
+WSDM,task illustration,25,10
+WSDM,main result,21,8.4
+WSDM,ablation study,19,7.6
+WSDM,data description,11,4.4
+WSDM,qualitative results,8,3.2
+WSDM,other,4,1.6

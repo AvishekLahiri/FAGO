@@ -1,0 +1,24 @@
+# CQ6: Which figures were reproduced or adapted from other works, from where, under what source licence, and with what rights statement?
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+
+SELECT ?figure ?mode ?source ?sourceVersion ?sourceLicence ?rights WHERE {
+  ?figure prov:wasDerivedFrom|prov:wasQuotedFrom ?source .
+  BIND (IF(EXISTS { ?figure prov:wasQuotedFrom ?source }, "reproduced", "adapted") AS ?mode)
+  OPTIONAL { ?sourceVersion po:contains ?source ; dcterms:license ?sl . ?sl rdfs:label ?sourceLicence }
+  OPTIONAL { ?figure dcterms:rights ?rights }
+}
+ORDER BY ?figure

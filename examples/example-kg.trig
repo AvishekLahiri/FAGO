@@ -1,0 +1,340 @@
+@prefix fago:    <https://w3id.org/fago/ontology#> .
+@prefix fagov:   <https://w3id.org/fago/vocab/> .
+@prefix fagoai:  <https://w3id.org/fago/ai#> .
+@prefix aifig:   <https://w3id.org/aifig/resource/> .
+@prefix img:     <https://w3id.org/aifig/image/> .
+@prefix g:       <https://w3id.org/aifig/graph/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix schema:  <https://schema.org/> .
+@prefix fabio:   <http://purl.org/spar/fabio/> .
+@prefix frbr:    <http://purl.org/vocab/frbr/core#> .
+@prefix doco:    <http://purl.org/spar/doco/> .
+@prefix po:      <http://www.essepuntato.it/2008/12/pattern#> .
+@prefix oa:      <http://www.w3.org/ns/oa#> .
+@prefix lpwct:   <https://linkedpaperswithcode.com/task/> .
+@prefix lpwcm:   <https://linkedpaperswithcode.com/method/> .
+@prefix lpwcd:   <https://linkedpaperswithcode.com/dataset/> .
+@prefix iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/> .
+@prefix ar:      <http://publications.europa.eu/resource/authority/access-right/> .
+@prefix ccl:     <http://creativecommons.org/licenses/> .
+@prefix deo:     <http://purl.org/spar/deo/> .
+
+# A SYNTHETIC example used to test FAGO: three papers with different licences.
+#   work1: preprint under CC BY 4.0, also published in the ACL Anthology (CC BY 4.0);
+#          Figure 3 has a task panel and a dataset panel with different functions;
+#          the chart in Figure 2(a) has its data extracted to a Vega-Lite file
+#   work2: journal article with no public licence; reprints a figure of work1 and
+#          adapts a figure of work3 with permission; contains an AI-generated image
+#   work3: preprint under CC BY-NC-ND 4.0; Figure 4 states its visual type, function and
+#          model once for three panels, and panel (c) overrides the model
+#
+# Values stated on a figure are shared by its panels unless a panel states its own
+# (fago-rules.ttl); scripts/validate.py writes the inherited values to graph 'inherited'.
+# Identifiers, people, tool versions and dates are illustrative. External entity IRIs
+# follow Linked Papers With Code patterns but are not guaranteed to resolve.
+#
+# Every statement lives in a named graph made by one activity. The default graph
+# says, for each named graph, which tool, model or person made it, when, from what,
+# and whether a person checked it.
+
+######################################################################
+#  Default graph: provenance of the named graphs
+######################################################################
+
+aifig:importer  a prov:SoftwareAgent ; schema:name "AIFig metadata importer" ; schema:softwareVersion "0.1.0" .
+aifig:extractor a prov:SoftwareAgent ; schema:name "AIFig figure extractor" ; schema:softwareVersion "0.1.0" .
+aifig:qwen      a prov:SoftwareAgent ; schema:name "Qwen3-VL" ; schema:softwareVersion "illustrative" .
+aifig:simFinder a prov:SoftwareAgent ; schema:name "AIFig similarity finder (image embeddings)" ; schema:softwareVersion "0.1.0" .
+aifig:ann3      a prov:Person ; schema:name "annotator 3" .
+aifig:user17    a prov:Person ; schema:name "user 17" .
+
+aifig:prompt_vt_v1 a fago:Prompt ; dcterms:created "2026-11-20"^^xsd:date ;
+    schema:text "Classify each panel of this figure into exactly one visual type from the list below and give the figure's function in the paper. Answer in JSON." .
+aifig:prompt_desc_v1 a fago:Prompt ; dcterms:created "2026-11-20"^^xsd:date ;
+    schema:text "Using the figure image and its caption, describe the figure in two or three sentences for a reader who cannot see it." .
+
+# --- work1 ---
+g:p1-metadata a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_meta1 .
+aifig:act_meta1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:importer ;
+    prov:used <https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:2501.00001&metadataPrefix=arXiv> ;
+    prov:endedAtTime "2026-11-18T09:12:00Z"^^xsd:dateTime .
+
+g:p1-figures a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_fig1 .
+aifig:act_fig1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:extractor ;
+    prov:used <https://arxiv.org/html/2501.00001> ;
+    prov:endedAtTime "2026-11-18T09:20:00Z"^^xsd:dateTime .
+
+g:p1-types a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_vt1 ; fago:confidence 0.87 .
+aifig:act_vt1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:qwen ;
+    prov:used aifig:prompt_vt_v1 , img:2501.00001-fig1.png , img:2501.00001-fig2.png , img:2501.00001-fig3.png ;
+    prov:endedAtTime "2026-11-21T10:02:00Z"^^xsd:dateTime .
+aifig:act_vt1_check a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:ann3 ;
+    prov:wasInformedBy aifig:act_vt1 ; prov:used g:p1-types ;
+    prov:endedAtTime "2026-11-22T15:40:00Z"^^xsd:dateTime .
+
+g:p1-entities a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_link1 .
+aifig:act_link1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:ann3 ;
+    prov:used <https://arxiv.org/html/2501.00001> ;
+    prov:endedAtTime "2026-11-22T16:05:00Z"^^xsd:dateTime .
+
+g:p1-creation a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_cre1 .
+aifig:act_cre1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:ann3 ;
+    prov:used <https://arxiv.org/html/2501.00001> ;
+    prov:endedAtTime "2026-11-22T16:10:00Z"^^xsd:dateTime .
+
+g:p1-descriptions a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_desc1 .
+aifig:act_desc1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:qwen ;
+    prov:used aifig:prompt_desc_v1 , img:2501.00001-fig2.png ;
+    prov:endedAtTime "2026-11-21T11:30:00Z"^^xsd:dateTime .
+
+g:p1-description-ann3 a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_hdesc1 .
+aifig:act_hdesc1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:ann3 ;
+    prov:endedAtTime "2026-11-22T17:00:00Z"^^xsd:dateTime .
+
+g:p1-chartdata a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_chart1 .
+aifig:act_chart1 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:chartExtractor ;
+    prov:used img:2501.00001-fig2a.png ;
+    prov:endedAtTime "2026-11-21T12:00:00Z"^^xsd:dateTime .
+aifig:chartExtractor a prov:SoftwareAgent ; schema:name "AIFig chart extractor (illustrative)" ; schema:softwareVersion "0.1.0" .
+
+g:user17 a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_user17 .
+aifig:act_user17 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:user17 ;
+    prov:endedAtTime "2026-11-30T20:15:00Z"^^xsd:dateTime .
+
+# --- work2 ---
+g:p2-metadata a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_meta2 .
+aifig:act_meta2 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:importer ;
+    prov:used <https://doi.org/10.0000/fago.example.2> ;
+    prov:endedAtTime "2026-11-18T09:14:00Z"^^xsd:dateTime .
+
+g:p2-figures a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_fig2 .
+aifig:act_fig2 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:extractor ;
+    prov:used <https://doi.org/10.0000/fago.example.2> ;
+    prov:endedAtTime "2026-11-18T09:31:00Z"^^xsd:dateTime .
+
+g:p2-types a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_vt2 .
+aifig:act_vt2 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:qwen ;
+    prov:used aifig:prompt_vt_v1 ;
+    prov:endedAtTime "2026-11-21T10:09:00Z"^^xsd:dateTime .
+
+g:p2-reuse a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_reuse2 .
+aifig:act_reuse2 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:ann3 ;
+    prov:used <https://doi.org/10.0000/fago.example.2> ;
+    prov:endedAtTime "2026-11-23T11:00:00Z"^^xsd:dateTime .
+
+# --- work3 ---
+g:p3-metadata a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_meta3 .
+aifig:act_meta3 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:importer ;
+    prov:used <https://export.arxiv.org/oai2?verb=GetRecord&identifier=oai:arXiv.org:2503.00003&metadataPrefix=arXiv> ;
+    prov:endedAtTime "2026-11-18T09:16:00Z"^^xsd:dateTime .
+
+g:p3-figures a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_fig3 .
+aifig:act_fig3 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:extractor ;
+    prov:used <https://arxiv.org/html/2503.00003> ;
+    prov:endedAtTime "2026-11-18T09:40:00Z"^^xsd:dateTime .
+
+g:p3-types a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_vt3 .
+aifig:act_vt3 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:qwen ;
+    prov:used aifig:prompt_vt_v1 ;
+    prov:endedAtTime "2026-11-21T10:15:00Z"^^xsd:dateTime .
+
+g:p3-entities a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_link3 .
+aifig:act_link3 a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:ann3 ;
+    prov:used <https://arxiv.org/html/2503.00003> ;
+    prov:endedAtTime "2026-11-23T12:00:00Z"^^xsd:dateTime .
+
+g:similar a fago:AssertionGraph ; prov:wasGeneratedBy aifig:act_sim ; fago:confidence 0.91 .
+aifig:act_sim a fago:ExtractionActivity ; prov:wasAssociatedWith aifig:simFinder ;
+    prov:used img:2501.00001-fig1.png , img:2503.00003-fig1.png ;
+    prov:endedAtTime "2026-11-24T08:00:00Z"^^xsd:dateTime .
+
+######################################################################
+#  work1: preprint (CC BY 4.0) and ACL Anthology version (CC BY 4.0)
+######################################################################
+
+g:p1-metadata {
+    aifig:work1 a fabio:ResearchPaper ;
+        dcterms:title "A Lightweight Tagger for Named Entities (example)"@en ;
+        frbr:realization aifig:p1_pre , aifig:p1_acl .
+    aifig:p1_pre a fabio:Preprint ; fabio:hasArXivId "2501.00001" ;
+        fabio:hasPublicationYear "2025"^^xsd:gYear ;
+        dcterms:license ccl:by\/4.0\/ .
+    aifig:p1_acl a fabio:ConferencePaper ; fabio:hasPublicationYear "2025"^^xsd:gYear ;
+        dcterms:license ccl:by\/4.0\/ .
+}
+
+g:p1-figures {
+    aifig:p1_pre po:contains aifig:fig1 , aifig:fig2 , aifig:fig8 , aifig:p1_sec1 , aifig:p1_sec3 .
+    aifig:p1_sec1 a doco:Section , deo:Introduction ; dcterms:title "1 Introduction" .
+    aifig:p1_sec3 a doco:Section , deo:Methods ;      dcterms:title "3 Method" .
+
+    aifig:fig1 a fago:Figure ; fago:figureNumber "Figure 1" ;
+        schema:caption "Overview of our tagger: a small Transformer encoder followed by a span classifier." ;
+        fago:altText "Diagram: input tokens pass through an encoder and a span classifier that outputs entity labels." ;
+        schema:image img:2501.00001-fig1.png ; schema:url <https://arxiv.org/html/2501.00001#S3.F1> ;
+        fago:mentionedIn aifig:p1_sec1 , aifig:p1_sec3 ;
+        fago:mentionText "Figure 1 gives an overview of our tagger." ,
+                         "As Figure 1 shows, the span classifier reads every candidate span from the encoder output and assigns it an entity type or none." .
+
+    aifig:fig2 a fago:Figure ; fago:figureNumber "Figure 2" ;
+        schema:caption "(a) F1 on CoNLL-2003 against the number of training sentences. (b) An example input and our tagger's output." ;
+        schema:image img:2501.00001-fig2.png ; schema:url <https://arxiv.org/html/2501.00001#S5.F2> ;
+        fago:hasPanel aifig:fig2_a , aifig:fig2_b .
+    aifig:fig2_a a fago:Panel ; fago:figureNumber "(a)" ; schema:image img:2501.00001-fig2a.png .
+    aifig:fig2_b a fago:Panel ; fago:figureNumber "(b)" ; schema:image img:2501.00001-fig2b.png .
+
+    aifig:fig8 a fago:Figure ; fago:figureNumber "Figure 3" ;
+        schema:caption "(a) The task: entity spans in an example sentence. (b) Entity types in CoNLL-2003." ;
+        schema:image img:2501.00001-fig3.png ;
+        fago:hasPanel aifig:fig8_a , aifig:fig8_b .
+    aifig:fig8_a a fago:Panel ; fago:figureNumber "(a)" .
+    aifig:fig8_b a fago:Panel ; fago:figureNumber "(b)" .
+}
+
+g:p1-types {
+    aifig:fig1   fago:visualType fagoai:NeuralArchitecture ; fago:function fagov:MethodOverview .
+    aifig:fig2_a fago:visualType fagoai:TrainingCurve .
+    aifig:fig2_b fago:visualType fagoai:PromptResponseExample .
+    aifig:fig2   fago:function fagov:Results .        # shared by the panels ...
+    aifig:fig2_b fago:function fagov:MethodOverview .             # ... except (b): the tagger at work on an example
+    aifig:fig8_a fago:visualType fagov:TextOrCode ; fago:function fagov:TaskIllustration .
+    aifig:fig8_b fago:visualType fagov:BarChart ;   fago:function fagov:DataDescription .
+}
+
+g:p1-entities {
+    aifig:ourTagger a fagoai:Method ; schema:name "our tagger" .
+    aifig:metric_f1 schema:name "F1 score" .
+    aifig:fig1   fagoai:showsTask lpwct:named-entity-recognition ; fagoai:showsMethod aifig:ourTagger , lpwcm:transformer ;
+                 schema:keywords "transformer" , "span classifier" , "encoder" .
+    aifig:fig2_a fagoai:showsMethod lpwcm:bert , aifig:ourTagger ;
+                 fagoai:showsDataset lpwcd:conll-2003 ;
+                 fagoai:showsMetric aifig:metric_f1 .
+    aifig:fig2_b fagoai:showsMethod aifig:ourTagger .
+    aifig:fig2   fagoai:showsTask lpwct:named-entity-recognition .   # shared by both panels
+    aifig:fig8   fagoai:showsTask lpwct:named-entity-recognition .
+    aifig:fig8_b fagoai:showsDataset lpwcd:conll-2003 .
+}
+
+g:p1-creation {
+    # declared in the acknowledgements: "Figure 1 was drawn with TikZ code written by Claude."
+    aifig:claude a prov:SoftwareAgent ; schema:name "Claude" .
+    aifig:fig1 fago:madeWith aifig:claude ; schema:digitalSourceType iptc:digitalCreation .
+}
+
+g:p1-descriptions {
+    # generated by a model (AI recaptioning)
+    aifig:desc1 a fago:Description ; oa:hasTarget aifig:fig2 ; oa:motivatedBy oa:describing ;
+        oa:bodyValue "Panel (a) shows our tagger reaching higher F1 than BERT on CoNLL-2003 at every training-set size, with the largest gap for small sets. Panel (b) shows a sentence with the entities our tagger found." ;
+        prov:wasGeneratedBy aifig:act_desc1 ; dcterms:created "2026-11-21"^^xsd:date ;
+        fago:confidence 0.74 .
+}
+
+g:p1-description-ann3 {
+    # written by a person
+    aifig:desc2 a fago:Description ; oa:hasTarget aifig:fig2_a ; oa:motivatedBy oa:describing ;
+        oa:bodyValue "Our tagger leads by about seven F1 points with 1,000 training sentences; the gap almost closes at 14,000." ;
+        dcterms:creator aifig:ann3 ; dcterms:created "2026-11-22"^^xsd:date .
+}
+
+g:p1-chartdata {
+    # the data behind panel (a), extracted into a Vega-Lite file stored next to the image
+    aifig:fig2_a fago:chartData aifig:fig2a_data .
+    aifig:fig2a_data a schema:DataDownload ;
+        schema:contentUrl <https://w3id.org/aifig/data/2501.00001-fig2a.vl.json> ;
+        dcterms:conformsTo <https://vega.github.io/schema/vega-lite/v5.json> .
+}
+
+g:user17 {
+    aifig:note1 a fago:PersonalNote ; oa:hasTarget aifig:fig2 ;
+        oa:bodyValue "Good baseline comparison for my related-work slide." ;
+        dcterms:creator aifig:user17 ; dcterms:created "2026-11-30"^^xsd:date ;
+        dcterms:accessRights ar:NON_PUBLIC .
+}
+
+######################################################################
+#  work2: journal article without a public licence
+######################################################################
+
+g:p2-metadata {
+    aifig:work2 a fabio:ResearchPaper ;
+        dcterms:title "Entity Tagging at Scale: A Survey (example)"@en ;
+        frbr:realization aifig:p2_j .
+    aifig:p2_j a fabio:JournalArticle ; fabio:hasPublicationYear "2026"^^xsd:gYear ;
+        dcterms:license fagov:NoPublicLicence ; dcterms:rightsHolder "Example Publisher" .
+}
+
+g:p2-figures {
+    aifig:p2_j po:contains aifig:fig3 , aifig:fig4 , aifig:fig5 .
+    aifig:fig3 a fago:Figure ; fago:figureNumber "Figure 1" ;
+        schema:caption "Machines reading the literature (image generated with Gemini)." ;
+        schema:image <https://publisher.example.org/fago-example-2/fig1.jpg> .       # link only: no public licence
+    aifig:fig4 a fago:Figure ; fago:figureNumber "Figure 4" ;
+        schema:caption "F1 against training-set size. Reprinted from [7] under CC BY 4.0." ;
+        schema:image <https://publisher.example.org/fago-example-2/fig4.jpg> .
+    aifig:fig5 a fago:Figure ; fago:figureNumber "Figure 5" ;
+        schema:caption "A typical diffusion pipeline. Adapted from [12] with the authors' permission." ;
+        schema:image <https://publisher.example.org/fago-example-2/fig5.jpg> .
+}
+
+g:p2-types {
+    aifig:fig3 fago:visualType fagov:Illustration ;        fago:function fagov:OtherFunction .
+    aifig:fig4 fago:visualType fagoai:TrainingCurve ;      fago:function fagov:MainResult .         # fine-grained, by the model
+    aifig:fig5 fago:visualType fagoai:NeuralArchitecture ; fago:function fagov:MethodOverview .
+}
+
+g:p2-reuse {
+    # read from the captions by a person: what was reused, and on what terms
+    aifig:gemini a prov:SoftwareAgent ; schema:name "Gemini" .
+    aifig:fig3 fago:madeWith aifig:gemini ; schema:digitalSourceType iptc:trainedAlgorithmicMedia .
+    aifig:fig4 prov:wasQuotedFrom aifig:fig2 ;                      # reproduced unchanged
+        dcterms:license ccl:by\/4.0\/ ;
+        dcterms:rights "Reprinted from [7] under CC BY 4.0." .
+    aifig:fig5 prov:wasDerivedFrom aifig:fig6 ;                     # adapted
+        dcterms:license fagov:NoPublicLicence ;
+        dcterms:rights "Adapted from [12] with the authors' permission." .
+}
+
+######################################################################
+#  work3: preprint under CC BY-NC-ND 4.0
+######################################################################
+
+g:p3-metadata {
+    aifig:work3 a fabio:ResearchPaper ;
+        dcterms:title "Small Diffusion Models for Figures (example)"@en ;
+        frbr:realization aifig:p3_pre .
+    aifig:p3_pre a fabio:Preprint ; fabio:hasArXivId "2503.00003" ;
+        fabio:hasPublicationYear "2025"^^xsd:gYear ;
+        dcterms:license ccl:by-nc-nd\/4.0\/ .
+}
+
+g:p3-figures {
+    aifig:p3_pre po:contains aifig:fig6 , aifig:fig7 .
+    aifig:fig6 a fago:Figure ; fago:figureNumber "Figure 1" ;
+        schema:caption "Architecture of our denoiser." ;
+        schema:image img:2503.00003-fig1.png .
+    aifig:fig7 a fago:Figure ; fago:figureNumber "Figure 4" ;
+        schema:caption "Samples from (a, b) our model at two sizes and (c) the DDPM baseline." ;
+        schema:image img:2503.00003-fig4.png ;
+        fago:hasPanel aifig:fig7_a , aifig:fig7_b , aifig:fig7_c .
+    aifig:fig7_a a fago:Panel ; fago:figureNumber "(a)" .
+    aifig:fig7_b a fago:Panel ; fago:figureNumber "(b)" .
+    aifig:fig7_c a fago:Panel ; fago:figureNumber "(c)" ; schema:caption "(c) the DDPM baseline." .
+}
+
+g:p3-types {
+    aifig:fig6 fago:visualType fagoai:NeuralArchitecture ; fago:function fagov:MethodOverview .
+    aifig:fig7 fago:visualType fagoai:GeneratedSamples ;   fago:function fagov:QualitativeResults .  # fine-grained, by the model   # for all three panels
+}
+
+g:p3-entities {
+    aifig:smallDiffusion a fagoai:Method ; schema:name "small diffusion model" .
+    aifig:fig6 fagoai:showsMethod aifig:smallDiffusion .
+    aifig:fig7   fagoai:showsMethod aifig:smallDiffusion .   # shared by the panels ...
+    aifig:fig7_c fagoai:showsMethod lpwcm:ddpm .             # ... except (c)
+}
+
+g:similar {
+    aifig:fig6 fago:similarTo aifig:fig1 .
+}

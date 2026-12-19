@@ -1,0 +1,51 @@
+figure,number,title,method,licence
+https://w3id.org/aifig/resource/figure/2402.12365-fig1,Figure 1,Universal Physics Transformers: A Framework For Efficiently Scaling Neural Operators,Universal Physics Transformers (UPTs),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2402.12365-fig3,Figure 3,Universal Physics Transformers: A Framework For Efficiently Scaling Neural Operators,Universal Physics Transformers (UPT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2403.01758-fig3,Figure 3,GCAN: Generative Counterfactual Attention-guided Network for Explainable Cognitive Decline Diagnostics based on fMRI Functional Connectivity,Atlas-Aware Bidirectional Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2404.01882-fig3,Figure 3,Scene Adaptive Sparse Transformer for Event-based Object Detection,Scene Adaptive Sparse Transformer (SAST),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2405.18758-fig5,Figure 5,Learning to Continually Learn with the Bayesian Principle,Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2405.18758-fig5,Figure 5,Learning to Continually Learn with the Bayesian Principle,transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2406.02657-fig1,Figure 1,Block Transformer: Global-to-Local Language Modeling for Fast Inference,Block Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2406.19393-fig3,Figure 3,Looking 3D: Anomaly Detection with 2D-3D Alignment,Correspondence Matching Transformer (CMT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2407.04620-fig13,Figure 13,Learning to (Learn at Test Time): RNNs with Expressive Hidden States,Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2407.04620-fig13,Figure 13,Learning to (Learn at Test Time): RNNs with Expressive Hidden States,transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2407.15589-fig1,Figure 1,Exploring the Effectiveness of Object-Centric Representations in Visual Question Answering: Comparative Insights with Foundation Models,Transformer Encoder,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2407.15589-fig1,Figure 1,Exploring the Effectiveness of Object-Centric Representations in Visual Question Answering: Comparative Insights with Foundation Models,transformer encoder,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2407.20766-fig2,Figure 2,Highly Efficient No-reference 4K Video Quality Assessment with Full-Pixel Covering Sampling and Training Strategy,Swin Transformer,CC BY-SA 4.0
+https://w3id.org/aifig/resource/figure/2408.04840-fig3,Figure 3,mPLUG-Owl3: Towards Long Image-Sequence Understanding in Multi-Modal Large Language Models,Flamingo Transformer Block,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2408.04840-fig3,Figure 3,mPLUG-Owl3: Towards Long Image-Sequence Understanding in Multi-Modal Large Language Models,Hyper Attention Transformer Block,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2408.08736-fig3,Figure 3,Task-Aware Dynamic Transformer for Efficient Arbitrary-Scale Image Super-Resolution,Multi-Scale Transformer Block (MSTB),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2408.08736-fig3,Figure 3,Task-Aware Dynamic Transformer for Efficient Arbitrary-Scale Image Super-Resolution,Task-Aware Dynamic Transformer (TADT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2408.08736-fig4,Figure 4,Task-Aware Dynamic Transformer for Efficient Arbitrary-Scale Image Super-Resolution,Task-Aware Dynamic Transformer (TADT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2410.02550-fig3,Figure 3,NestedMorph: Enhancing Deformable Medical Image Registration with Nested Attention Mechanisms,Spatial Transformer Network,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2410.09396-fig2,Figure 2,ExpGest: Expressive Speaker Generation Using Diffusion Model and Hybrid Audio-Text Guidance,Transformer_encoder based Network,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2410.17856-fig3,Figure 3,ROCKET-1: Mastering Open-World Interaction with Visual-Temporal Context Prompting,Causal Transformer,CC0 1.0 (public domain dedication)
+https://w3id.org/aifig/resource/figure/2411.02299-fig2,Figure 2,Grouped Discrete Representation for Object-Centric Learning,Transformer-based OCL,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2412.17210-fig3,Figure 3,Dual Conditioned Motion Diffusion for Pose-Based Video Anomaly Detection,Motion Transformer,CC BY-SA 4.0
+https://w3id.org/aifig/resource/figure/2501.09221-fig1,Figure 1,ASCENT-ViT: Attention-based Scale-aware Concept Learning Framework for Enhanced Alignment in Vision Transformers,Vision Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2502.18008-fig5,Figure 5,NotaGen: Advancing Musicality in Symbolic Music Generation with Large Language Model Training Paradigms,MIDI Event Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2504.04903-fig4,Figure 4,Lumina-OmniLV: A Unified Multimodal Framework for General Low-Level Vision,Diffusion Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2504.04903-fig4,Figure 4,Lumina-OmniLV: A Unified Multimodal Framework for General Low-Level Vision,diffusion transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2508.09785-fig1,Figure 1,DSS-Prompt: Dynamic-Static Synergistic Prompting for Few-Shot Class-Incremental Learning,Vision Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2508.13135-fig5,Figure 5,Training Machine Learning Models on Human Spatio-temporal Mobility Data: An Experimental Study [Experiment Paper],Transformer,CC BY-SA 4.0
+https://w3id.org/aifig/resource/figure/2508.13135-fig5,Figure 5,Training Machine Learning Models on Human Spatio-temporal Mobility Data: An Experimental Study [Experiment Paper],transformer,CC BY-SA 4.0
+https://w3id.org/aifig/resource/figure/2509.21420-fig3,Figure 3,QuadGPT: Native Quadrilateral Mesh Generation with Autoregressive Models,Hourglass Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2509.25001-fig1,Figure 1,LVT: Large-Scale Scene Reconstruction via Local View Transformers,Local View Transformer (LVT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2509.25001-fig2,Figure 2,LVT: Large-Scale Scene Reconstruction via Local View Transformers,Local View Transformer (LVT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2509.25001-fig7,Figure 7,LVT: Large-Scale Scene Reconstruction via Local View Transformers,Local View Transformer (LVT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2510.01176-fig3,Figure 3,Audio Driven Real-Time Facial Animation for Social Telepresence,online Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2510.18313-fig2,Figure 2,OmniNWM: Omniscient Driving Navigation World Models,Panoramic Diffusion Transformer (PDiT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2512.02667-fig1,Figure 1,Graph VQ-Transformer (GVT): Fast and Accurate Molecular Generation via High-Fidelity Discrete Latents,Graph VQ-Transformer (GVT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2512.20479-fig2,Figure 2,UTDesign: A Unified Framework for Stylized Text Editing and Generation in Graphic Design Images,Diffusion Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2512.20479-fig2,Figure 2,UTDesign: A Unified Framework for Stylized Text Editing and Generation in Graphic Design Images,diffusion transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2601.12224-fig2,Figure 2,"Where It Moves, It Matters: Referring Surgical Instrument Segmentation via Motion",Swin Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2601.20116-fig6,Figure 6,In-Context Reinforcement Learning From Suboptimal Historical Data,Decision Importance Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2602.08337-fig3,Figure 3,Language-Guided Transformer Tokenizer for Human Motion Generation,Transformer Detokenizer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2602.08337-fig3,Figure 3,Language-Guided Transformer Tokenizer for Human Motion Generation,Transformer-based Tokenizer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2602.15849-fig1,Figure 1,IntelliAsk: Learning to Ask High-Quality Research Questions via RLVR,TransformerResidualHead,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2603.19176-fig3,Figure 3,Few-shot Acoustic Synthesis with Multimodal Flow Matching,Diffusion Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2603.19176-fig3,Figure 3,Few-shot Acoustic Synthesis with Multimodal Flow Matching,diffusion transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2604.19403-fig1,Figure 1,VecHeart: Holistic Four-Chamber Cardiac Anatomy Modeling via Hybrid VecSets,Hybrid Part Transformer,CC BY-SA 4.0
+https://w3id.org/aifig/resource/figure/2607.00398-fig1,Figure 1,Holographic Quantum Transformer: A Generalist Neuro-Symbolic Architecture for Solving Frustrated Systems via Generative Attention,Holographic Quantum Transformer (HQT),CC BY 4.0
+https://w3id.org/aifig/resource/figure/2609.16060-fig4,Figure 4,HintMiner: Automatic Question Hints Mining From Q&A Web Posts with Language Model via Self-Supervised Learning,Transformer,CC BY 4.0
+https://w3id.org/aifig/resource/figure/2609.16060-fig4,Figure 4,HintMiner: Automatic Question Hints Mining From Q&A Web Posts with Language Model via Self-Supervised Learning,transformer,CC BY 4.0

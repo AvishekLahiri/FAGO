@@ -1,0 +1,137 @@
+{
+ "AAAI": [
+  "AAAI Conference on Artificial Intelligence"
+ ],
+ "ACL": [
+  "Annual Meeting of the Association for Computational Linguistics"
+ ],
+ "ACMMM": [
+  "ACM Multimedia"
+ ],
+ "COLT": [
+  "Annual Conference Computational Learning Theory"
+ ],
+ "CVPR": [
+  "Computer Vision and Pattern Recognition"
+ ],
+ "EC": [
+  "ACM Conference on Economics and Computation"
+ ],
+ "ECCV": [
+  "European Conference on Computer Vision"
+ ],
+ "EMNLP": [
+  "Conference on Empirical Methods in Natural Language Processing"
+ ],
+ "HRI": [
+  "IEEE/ACM International Conference on Human-Robot Interaction"
+ ],
+ "ICAPS": [
+  "International Conference on Automated Planning and Scheduling"
+ ],
+ "ICCV": [
+  "IEEE International Conference on Computer Vision"
+ ],
+ "ICDM": [
+  "Industrial Conference on Data Mining"
+ ],
+ "ICLR": [
+  "International Conference on Learning Representations"
+ ],
+ "ICML": [
+  "International Conference on Machine Learning"
+ ],
+ "ICRA": [
+  "IEEE International Conference on Robotics and Automation"
+ ],
+ "IJCAI": [
+  "International Joint Conference on Artificial Intelligence"
+ ],
+ "KDD": [
+  "Knowledge Discovery and Data Mining"
+ ],
+ "KR": [
+  "International Conference on Principles of Knowledge Representation and Reasoning"
+ ],
+ "NeurIPS": [
+  "Neural Information Processing Systems"
+ ],
+ "SIGGRAPH": [
+  "International Conference on Computer Graphics and Interactive Techniques"
+ ],
+ "SIGGRAPHAsia": [
+  "ACM SIGGRAPH Conference and Exhibition on Computer Graphics and Interactive Techniques in Asia"
+ ],
+ "PPSN": [
+  "Parallel Problem Solving from Nature"
+ ],
+ "SAT": [
+  "International Conference on Theory and Applications of Satisfiability Testing"
+ ],
+ "SIGSPATIAL": [
+  "SIGSPATIAL/GIS"
+ ],
+ "UAI": [
+  "Conference on Uncertainty in Artificial Intelligence"
+ ],
+ "WACV": [
+  "IEEE Workshop/Winter Conference on Applications of Computer Vision"
+ ],
+ "WSDM": [
+  "Web Search and Data Mining"
+ ],
+ "ICME": [
+  "IEEE International Conference on Multimedia and Expo"
+ ],
+ "IJCAR": [
+  "International Joint Conference on Automated Reasoning"
+ ],
+ "Interspeech": [
+  "Interspeech"
+ ],
+ "IROS": [
+  "IEEE/RJS International Conference on Intelligent RObots and Systems"
+ ],
+ "MICCAI": [
+  "International Conference on Medical Image Computing and Computer-Assisted Intervention"
+ ],
+ "NAACL": [
+  "North American Chapter of the Association for Computational Linguistics"
+ ],
+ "AAMAS": [
+  "Adaptive Agents and Multi-Agents Systems"
+ ],
+ "MMSys": [
+  "ACM SIGMM Conference on Multimedia Systems"
+ ],
+ "AISTATS": [
+  "International Conference on Artificial Intelligence and Statistics"
+ ],
+ "BMVC": [
+  "British Machine Vision Conference"
+ ],
+ "CADE": [
+  "CADE"
+ ],
+ "CIKM": [
+  "International Conference on Information and Knowledge Management"
+ ],
+ "CP": [
+  "International Conference on Principles and Practice of Constraint Programming"
+ ],
+ "EACL": [
+  "Conference of the European Chapter of the Association for Computational Linguistics"
+ ],
+ "ECAI": [
+  "European Conference on Artificial Intelligence"
+ ],
+ "ECMLPKDD": [
+  "ECML/PKDD"
+ ],
+ "FOGA": [
+  "Foundations of Genetic Algorithms"
+ ],
+ "GECCO": [
+  "Annual Conference on Genetic and Evolutionary Computation"
+ ]
+}

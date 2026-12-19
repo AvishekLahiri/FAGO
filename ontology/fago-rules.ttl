@@ -1,0 +1,76 @@
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix fago:    <https://w3id.org/fago/ontology#> .
+@prefix fagor:   <https://w3id.org/fago/rules#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+#################################################################
+#  FAGO inheritance rules (SHACL Advanced Features, SPARQL rules)
+#
+#  A value stated on a figure is shared by all its panels, and a
+#  value stated on a paper version is shared by its figures, unless
+#  the panel (or figure) states its own value for the same property.
+#  "Its own value replaces the inherited one", property by property:
+#  a panel with its own dataset still inherits the figure's task.
+#
+#  This is a default with exceptions, which OWL cannot express (OWL is
+#  monotonic), so it runs as a rule step. Run the rules on STATED data
+#  only (not on reasoner output) and store what they produce in a named
+#  graph of its own, described like any other assertion graph, so that
+#  stated and inherited values stay apart.
+#
+#  Inherited down:  function, visual type, the AI-layer links, licence.
+#  Not inherited:   captions (the figure caption is context for every
+#                   panel; a panel may add its own "(a) ..." caption),
+#                   descriptions, personal notes, similarTo.
+#################################################################
+
+<https://w3id.org/fago/rules> a owl:Ontology ;
+    owl:versionInfo "1.0.0" ;
+    dcterms:title "FAGO inheritance rules"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    sh:declare [ sh:prefix "fago" ; sh:namespace "https://w3id.org/fago/ontology#"^^xsd:anyURI ] ,
+               [ sh:prefix "fagoai" ; sh:namespace "https://w3id.org/fago/ai#"^^xsd:anyURI ] ,
+               [ sh:prefix "dcterms" ; sh:namespace "http://purl.org/dc/terms/"^^xsd:anyURI ] ,
+               [ sh:prefix "po" ; sh:namespace "http://www.essepuntato.it/2008/12/pattern#"^^xsd:anyURI ] .
+
+fagor:PanelInheritance a sh:NodeShape ;
+    sh:targetClass fago:Panel ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 1 ;
+        rdfs:comment "Function, visual type and AI-layer links of the figure, where the panel has none of its own for that property." ;
+        sh:prefixes <https://w3id.org/fago/rules> ;
+        sh:construct """
+            CONSTRUCT { $this ?p ?o }
+            WHERE {
+              VALUES ?p { fago:function fago:visualType fagoai:depicts
+                          fagoai:showsTask fagoai:showsMethod fagoai:showsDataset fagoai:showsMetric }
+              ?figure fago:hasPanel $this ; ?p ?o .
+              FILTER NOT EXISTS { $this ?p ?own }
+            }""" ] ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 2 ;
+        rdfs:comment "Licence: the panel's own, else its figure's, else that of the paper version." ;
+        sh:prefixes <https://w3id.org/fago/rules> ;
+        sh:construct """
+            CONSTRUCT { $this dcterms:license ?lic }
+            WHERE {
+              ?figure fago:hasPanel $this .
+              FILTER NOT EXISTS { $this dcterms:license ?own }
+              OPTIONAL { ?figure dcterms:license ?fl }
+              OPTIONAL { ?version po:contains ?figure ; dcterms:license ?vl }
+              BIND (COALESCE(?fl, ?vl) AS ?lic)
+              FILTER (BOUND(?lic))
+            }""" ] .
+
+fagor:FigureInheritance a sh:NodeShape ;
+    sh:targetClass fago:Figure ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 1 ;
+        rdfs:comment "Licence of the paper version, where the figure has none of its own." ;
+        sh:prefixes <https://w3id.org/fago/rules> ;
+        sh:construct """
+            CONSTRUCT { $this dcterms:license ?lic }
+            WHERE {
+              ?version po:contains $this ; dcterms:license ?lic .
+              FILTER NOT EXISTS { $this dcterms:license ?own }
+            }""" ] .

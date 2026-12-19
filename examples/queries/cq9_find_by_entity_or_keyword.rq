@@ -1,0 +1,25 @@
+# CQ9: Which figures or panels show a given method (here: Transformer), found through an entity link or a keyword?
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+PREFIX lpwcm:   <https://linkedpaperswithcode.com/method/>
+
+SELECT DISTINCT ?figure ?item ?how WHERE {
+  ?figure a fago:Figure ; fago:hasPanel? ?item .
+  { ?item fagoai:showsMethod lpwcm:transformer . BIND ("entity link" AS ?how) }
+  UNION
+  { ?item schema:keywords ?k . FILTER (LCASE(STR(?k)) = "transformer") BIND ("keyword" AS ?how) }
+}
+ORDER BY ?figure ?item ?how

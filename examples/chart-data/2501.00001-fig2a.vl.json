@@ -1,0 +1,22 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "SYNTHETIC example: data behind Figure 2(a) of the example paper 2501.00001, as a chart extractor would store it.",
+  "mark": "line",
+  "data": {
+    "values": [
+      {"training_sentences": 1000,  "system": "BERT", "F1": 71.2},
+      {"training_sentences": 1000,  "system": "Ours", "F1": 78.5},
+      {"training_sentences": 4000,  "system": "BERT", "F1": 83.0},
+      {"training_sentences": 4000,  "system": "Ours", "F1": 86.1},
+      {"training_sentences": 8000,  "system": "BERT", "F1": 88.4},
+      {"training_sentences": 8000,  "system": "Ours", "F1": 89.6},
+      {"training_sentences": 14000, "system": "BERT", "F1": 91.3},
+      {"training_sentences": 14000, "system": "Ours", "F1": 91.5}
+    ]
+  },
+  "encoding": {
+    "x": {"field": "training_sentences", "type": "quantitative", "title": "Training sentences"},
+    "y": {"field": "F1", "type": "quantitative", "title": "F1 (%)"},
+    "color": {"field": "system", "type": "nominal", "title": "System"}
+  }
+}

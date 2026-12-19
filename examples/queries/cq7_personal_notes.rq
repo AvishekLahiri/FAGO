@@ -1,0 +1,23 @@
+# CQ7: Which figures has a user annotated privately, with what notes, and what do they show?
+PREFIX fago:    <https://w3id.org/fago/ontology#>
+PREFIX fagov:   <https://w3id.org/fago/vocab/>
+PREFIX fagoai:  <https://w3id.org/fago/ai#>
+PREFIX aifig:   <https://w3id.org/aifig/resource/>
+PREFIX g:       <https://w3id.org/aifig/graph/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX schema:  <https://schema.org/>
+PREFIX po:      <http://www.essepuntato.it/2008/12/pattern#>
+PREFIX oa:      <http://www.w3.org/ns/oa#>
+PREFIX cc:      <http://creativecommons.org/ns#>
+PREFIX iptc:    <http://cv.iptc.org/newscodes/digitalsourcetype/>
+PREFIX lpwcd:   <https://linkedpaperswithcode.com/dataset/>
+
+SELECT ?figure ?note ?type ?access WHERE {
+  GRAPH g:user17 { ?n a fago:PersonalNote ; oa:hasTarget ?figure ; oa:bodyValue ?note ; dcterms:accessRights ?access }
+  ?figure fago:hasPanel? ?x .
+  ?x fago:visualType ?type .
+}
+ORDER BY ?figure ?type

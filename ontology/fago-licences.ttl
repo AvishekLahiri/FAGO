@@ -1,0 +1,76 @@
+@prefix fagov:   <https://w3id.org/fago/vocab/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix cc:      <http://creativecommons.org/ns#> .
+
+#################################################################
+#  Reuse terms of the licences met in AI papers, in the Creative
+#  Commons Rights Expression Language (ccREL). The statements for the
+#  CC licences repeat what Creative Commons publishes for them; they
+#  are bundled so that queries work offline. Licence IRIs use the
+#  http:// form that arXiv metadata uses; the pipeline normalises
+#  https:// links to it.
+#
+#  A licence that permits nothing (no cc:permits) means: reuse needs
+#  the rights holder's permission.
+#################################################################
+
+<https://w3id.org/fago/licences>
+    a owl:Ontology ;
+    owl:versionInfo "1.0.0" ;
+    dcterms:title "Reuse terms of licences common in AI papers (ccREL)"@en ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:created "2026-12-09"^^xsd:date .
+
+cc:License a owl:Class .
+cc:permits a owl:ObjectProperty .  cc:requires a owl:ObjectProperty .  cc:prohibits a owl:ObjectProperty .
+cc:legalcode a owl:AnnotationProperty .
+cc:Reproduction a owl:NamedIndividual .  cc:Distribution a owl:NamedIndividual .  cc:DerivativeWorks a owl:NamedIndividual .
+cc:Attribution a owl:NamedIndividual .   cc:Notice a owl:NamedIndividual .        cc:ShareAlike a owl:NamedIndividual .
+cc:CommercialUse a owl:NamedIndividual .
+
+<http://creativecommons.org/publicdomain/zero/1.0/> a cc:License ; rdfs:label "CC0 1.0 (public domain dedication)"@en ;
+    cc:permits cc:Reproduction , cc:Distribution , cc:DerivativeWorks .
+
+<http://creativecommons.org/licenses/by/4.0/> a cc:License ; rdfs:label "CC BY 4.0"@en ;
+    cc:permits cc:Reproduction , cc:Distribution , cc:DerivativeWorks ;
+    cc:requires cc:Attribution , cc:Notice .
+
+<http://creativecommons.org/licenses/by-sa/4.0/> a cc:License ; rdfs:label "CC BY-SA 4.0"@en ;
+    cc:permits cc:Reproduction , cc:Distribution , cc:DerivativeWorks ;
+    cc:requires cc:Attribution , cc:Notice , cc:ShareAlike .
+
+<http://creativecommons.org/licenses/by-nc/4.0/> a cc:License ; rdfs:label "CC BY-NC 4.0"@en ;
+    cc:permits cc:Reproduction , cc:Distribution , cc:DerivativeWorks ;
+    cc:requires cc:Attribution , cc:Notice ;
+    cc:prohibits cc:CommercialUse .
+
+<http://creativecommons.org/licenses/by-nc-sa/4.0/> a cc:License ; rdfs:label "CC BY-NC-SA 4.0"@en ;
+    cc:permits cc:Reproduction , cc:Distribution , cc:DerivativeWorks ;
+    cc:requires cc:Attribution , cc:Notice , cc:ShareAlike ;
+    cc:prohibits cc:CommercialUse .
+
+<http://creativecommons.org/licenses/by-nc-sa/3.0/> a cc:License ; rdfs:label "CC BY-NC-SA 3.0 (ACL Anthology before 2016)"@en ;
+    cc:permits cc:Reproduction , cc:Distribution , cc:DerivativeWorks ;
+    cc:requires cc:Attribution , cc:Notice , cc:ShareAlike ;
+    cc:prohibits cc:CommercialUse .
+
+<http://creativecommons.org/licenses/by-nd/4.0/> a cc:License ; rdfs:label "CC BY-ND 4.0"@en ;
+    cc:permits cc:Reproduction , cc:Distribution ;
+    cc:requires cc:Attribution , cc:Notice .
+
+<http://creativecommons.org/licenses/by-nc-nd/4.0/> a cc:License ; rdfs:label "CC BY-NC-ND 4.0"@en ;
+    cc:permits cc:Reproduction , cc:Distribution ;
+    cc:requires cc:Attribution , cc:Notice ;
+    cc:prohibits cc:CommercialUse .
+
+<http://arxiv.org/licenses/nonexclusive-distrib/1.0/> a cc:License ;
+    rdfs:label "arXiv perpetual, non-exclusive licence to distribute"@en ;
+    rdfs:comment "Lets arXiv distribute the paper; grants nothing to others. Reuse needs the rights holder's permission."@en ;
+    cc:legalcode <http://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html> .
+
+fagov:NoPublicLicence a cc:License ;
+    rdfs:label "no public licence"@en ;
+    rdfs:comment "No public licence is known for the work: copyright stays with the authors or the publisher (for example, papers that grant a venue only a non-exclusive licence to publish). Reuse needs the rights holder's permission."@en .

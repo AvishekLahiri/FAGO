@@ -1,0 +1,82 @@
+@prefix fago:    <https://w3id.org/fago/ontology#> .
+@prefix fagov:   <https://w3id.org/fago/vocab/> .
+@prefix fagoai:  <https://w3id.org/fago/ai#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+
+#################################################################
+#  FAGO AI layer: what AI figures are about
+#
+#  4 classes, 5 object properties, 7 visual types that refine the
+#  core visual types. Research entities can come from Linked Papers With
+#  Code, Wikidata or any other source; the property ranges type them,
+#  so a reasoner knows that whatever a figure showsDataset is a
+#  dataset. What role the figure plays (describing a method, comparing
+#  results, ...) is said by its function, not by these links. A figure inherits what its panels depict (property chain).
+#  Other fields can write their own layer the same way.
+#################################################################
+
+<https://w3id.org/fago/ai>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/fago/ai/1.0.0> ;
+    owl:versionInfo "1.0.0" ;
+    owl:imports <https://w3id.org/fago/ontology> ;
+    dcterms:title "FAceted fiGure Ontology (FAGO): AI layer"@en ;
+    dcterms:description "Links figures and panels of AI papers (machine learning, NLP, vision, ...) to the tasks, methods, datasets and metrics they show, and adds AI-specific visual types."@en ;
+    dcterms:creator "Avishek Lahiri", "Debarshi Kumar Sanyal" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:created "2026-12-09"^^xsd:date ;
+    vann:preferredNamespacePrefix "fagoai" ;
+    vann:preferredNamespaceUri "https://w3id.org/fago/ai#" .
+
+skos:Concept a owl:Class .  skos:inScheme a owl:ObjectProperty .  skos:broader a owl:ObjectProperty .
+<https://schema.org/about> a owl:ObjectProperty .
+fago:hasPanel a owl:ObjectProperty .
+
+# ---------------- classes (4) ----------------
+fagoai:Task a owl:Class ; rdfs:label "task"@en ;
+    skos:definition "A research problem, such as named entity recognition or image classification."@en .
+fagoai:Method a owl:Class ; rdfs:label "method, model or system"@en ;
+    skos:definition "A method, model architecture, trained model or system, the paper's own or a baseline."@en .
+fagoai:Dataset a owl:Class ; rdfs:label "dataset or benchmark"@en ;
+    skos:definition "A dataset, benchmark or environment used for training or evaluation."@en .
+fagoai:Metric a owl:Class ; rdfs:label "metric"@en ;
+    skos:definition "An evaluation measure, such as F1 or top-1 accuracy."@en .
+
+# ---------------- object properties (5) ----------------
+fagoai:depicts a owl:ObjectProperty ; rdfs:subPropertyOf <https://schema.org/about> ; rdfs:label "depicts"@en ;
+    skos:definition "A figure or panel is about a research entity. A figure depicts whatever its panels depict."@en ;
+    owl:propertyChainAxiom ( fago:hasPanel fagoai:depicts ) .
+
+fagoai:showsTask a owl:ObjectProperty ; rdfs:subPropertyOf fagoai:depicts ; rdfs:range fagoai:Task ;
+    rdfs:label "shows task"@en ;
+    skos:definition "The figure or panel shows or concerns this task, e.g. named entity recognition."@en .
+fagoai:showsMethod a owl:ObjectProperty ; rdfs:subPropertyOf fagoai:depicts ; rdfs:range fagoai:Method ;
+    rdfs:label "shows method"@en ;
+    skos:definition "The figure or panel shows this method, model or system: its architecture (e.g. the Transformer), its outputs, or its results next to others. Whether it describes or compares is said by the function."@en .
+fagoai:showsDataset a owl:ObjectProperty ; rdfs:subPropertyOf fagoai:depicts ; rdfs:range fagoai:Dataset ;
+    rdfs:label "shows dataset"@en ;
+    skos:definition "The figure or panel shows data from this dataset or results on it."@en .
+fagoai:showsMetric a owl:ObjectProperty ; rdfs:subPropertyOf fagoai:depicts ; rdfs:range fagoai:Metric ;
+    rdfs:label "shows metric"@en ;
+    skos:definition "The figure or panel reports this evaluation measure."@en .
+
+# ---------------- AI visual types (7), refining core visual types ----------------
+fagoai:NeuralArchitecture    a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Diagram ;
+    skos:prefLabel "neural architecture diagram"@en .
+fagoai:TrainingCurve         a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:LineChart ;
+    skos:prefLabel "training or scaling curve"@en .
+fagoai:ConfusionMatrix       a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Heatmap ;
+    skos:prefLabel "confusion matrix"@en .
+fagoai:AttentionMap          a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:Heatmap ;
+    skos:prefLabel "attention or saliency map"@en .
+fagoai:EmbeddingPlot         a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:ScatterPlot ;
+    skos:prefLabel "embedding plot (t-SNE, UMAP, ...)"@en .
+fagoai:GeneratedSamples      a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:ImageGrid ;
+    skos:prefLabel "generated samples"@en .
+fagoai:PromptResponseExample a fago:VisualType ; skos:inScheme fagov:VisualTypeScheme ; skos:broader fagov:TextOrCode ;
+    skos:prefLabel "prompt and response example"@en .

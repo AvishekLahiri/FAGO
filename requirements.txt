@@ -1,0 +1,6 @@
+# Validation, queries and evaluation (CPU only). validate.py also needs a JDK (java and javac).
+rdflib>=7.1
+pyshacl>=0.30
+owlready2>=0.47
+pyoxigraph>=0.4
+rapidfuzz>=3.0
