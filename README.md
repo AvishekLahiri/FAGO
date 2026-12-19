@@ -6,17 +6,6 @@
 
 This repository holds the ontology, the knowledge graph, the benchmark and the code for the paper *FAGO: An Ontology for Figures in Scholarly Papers* (Avishek Lahiri and Debarshi Kumar Sanyal, Indian Association for the Cultivation of Science).
 
-| folder | content |
-|---|---|
-| [`ontology/`](ontology) | FAGO core, AI-specific layer, licence terms, SHACL shapes, inheritance rules; [list of terms](ontology/TERMS.md) |
-| [`kg/`](kg) | AIFig-KG as named RDF graphs |
-| [`queries/`](queries) | the SPARQL queries of the paper, with complete results |
-| [`benchmark/`](benchmark) | 720 labelled figures with paper-disjoint splits, and the test predictions of every system |
-| [`examples/`](examples) | a small synthetic graph that uses all of FAGO, with ten competency-question queries |
-| [`corpus/`](corpus) | venues, sampled papers and their arXiv licences, and the scripts that collected them |
-| [`pipeline/`](pipeline) | figure extraction, annotation, LoRA training, baselines and graph construction |
-| [`scripts/`](scripts) | validation, queries, statistics and evaluation |
-
 ## Quick start
 
 ```bash
@@ -67,12 +56,6 @@ Entity names that differ only in case are one entity. The entity vocabulary is t
 | [`reusable_transformer_diagrams.rq`](queries/reusable_transformer_diagrams.rq) | [39 figures](queries/results/reusable_transformer_diagrams.csv) (one row per figure and method name) |
 | [`functions_by_venue.rq`](queries/functions_by_venue.rq) | [functions per venue](queries/results/functions_by_venue.csv), e.g. qualitative results: CVPR 38.1%, ACL 8.6% |
 
-### Limits
-
-- Visual types, functions, panels and entities in AIFig-KG are model output; see the benchmark for the accuracy to expect.
-- Entities are identified by name and are not linked to external knowledge bases, so "ImageNet" and "ImageNet-1K" are separate.
-- AIFig-KG has no values for creation tools, added descriptions, user notes, chart data or links between figures. FAGO supports them, and the example graph shows how.
-- Image files are not distributed here. Each figure links to its page in the arXiv PDF through `schema:url`; the `https://w3id.org/aifig/image/` IRIs are identifiers only.
 
 ## Results
 
@@ -99,15 +82,6 @@ Test split of the benchmark: 200 figures from 62 papers.
 - Code: [MIT](LICENSE).
 - Captions and citing sentences in AIFig-KG are quoted from papers and stay under the licence of their paper, which the graph records for every paper and figure. They are included only for papers under a Creative Commons licence or CC0. For papers under arXiv's default licence the graph has metadata, section headings, locations and annotations only.
 
-## Citation
 
-```bibtex
-@inproceedings{lahiri2027fago,
-  title     = {{FAGO}: An Ontology for Figures in Scholarly Papers},
-  author    = {Lahiri, Avishek and Sanyal, Debarshi Kumar},
-  booktitle = {Proceedings of the ACM Web Conference 2027 (WWW '27)},
-  year      = {2027}
-}
-```
 
 Questions, corrections and extensions are welcome as GitHub issues and pull requests.
