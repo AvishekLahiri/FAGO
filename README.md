@@ -6,6 +6,8 @@
 
 This repository holds the ontology, the knowledge graph, the benchmark and the code for the paper *FAGO: An Ontology for Figures in Scholarly Papers* (Avishek Lahiri and Debarshi Kumar Sanyal, Indian Association for the Cultivation of Science).
 
+FAGO and the VLM decoding schema support 21 visual types and 9 scientific functions. The 720 reference figures used cover 20 visual types (excluding OtherVisual), and the test set covers 8 functions (excluding Results). In AIFig-KG, OtherVisual occurs 10 times and Results never occurs.
+
 ## Quick start
 
 ```bash
