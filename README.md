@@ -6,8 +6,6 @@
 
 This repository holds the ontology, the knowledge graph, the benchmark and the code for the paper *FAGO: An Ontology for Figures in Scholarly Papers* (Avishek Lahiri and Debarshi Kumar Sanyal, Indian Association for the Cultivation of Science).
 
-FAGO and the VLM decoding schema support 21 visual types and 9 scientific functions. The 720 reference figures used cover 20 visual types (excluding OtherVisual), and the test set covers 8 functions (excluding Results). In AIFig-KG, OtherVisual occurs 10 times and Results never occurs.
-
 ## Quick start
 
 ```bash
@@ -58,6 +56,12 @@ Entity names that differ only in case are one entity. The entity vocabulary is t
 | [`reusable_transformer_diagrams.rq`](queries/reusable_transformer_diagrams.rq) | [39 figures](queries/results/reusable_transformer_diagrams.csv) (one row per figure and method name) |
 | [`functions_by_venue.rq`](queries/functions_by_venue.rq) | [functions per venue](queries/results/functions_by_venue.csv), e.g. qualitative results: CVPR 38.1%, ACL 8.6% |
 
+## Benchmark
+
+To develop and evaluate models for automatic figure annotation, we manually annotated 720 figures from 171 AI papers using FAGO. Of these, 520 figures from 109 papers were used for model development and training, and 200 figures from 62 other papers were reserved for testing.
+
+FAGO defines 21 visual types and 9 scientific functions, all supported by the VLM decoding schema. The benchmark covers 20 visual types (`OtherVisual` is absent) and all 9 functions, of which 8 occur in the test set
+(`Results` occurs only in the training set).
 
 ## Results
 
